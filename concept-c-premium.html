@@ -1382,7 +1382,7 @@ header.is-scrolled > div{padding-top:10px!important;padding-bottom:10px!importan
     whenSeen(el, function () {
       var t0 = performance.now();
       (function tick(t) { var p = Math.min(1, (t - t0) / 1100); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(tick); })(t0);
-    });
+    }, '0px'); // count as soon as any part is visible, so hero stats never sit at 0
   });
 
   /* 5. Horizon dividers draw across; section headings rise word by word. */
