@@ -1,0 +1,1578 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Concept C · Premium · Ground Up Insurance</title>
+<meta name="description" content="Concept C · Premium tier homepage mockup for Ground Up Insurance, centered on Personal Insurance." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink:        '#f4ecdc',
+        navy:       '#d6ec8c',
+        navyDeep:   '#0a1d10',
+        white:      '#FFFFFF',
+        offwhite:   '#12301a',
+        paper:      '#0d2513',
+        sand:       '#24482d',
+        client:     '#d6ec8c',
+        clientLight:'#d6ec8c',
+        clientDeep: '#0a1d10',
+        clientPale: '#24482d',
+        muted:      '#b5c4b0',
+        line:       '#2b4a33',
+      },
+      fontFamily: {
+        sans:  ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+        slab:  ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+        mono:  ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+      },
+      letterSpacing: { tightest: '-0.025em' },
+    }
+  }
+}
+</script>
+<style>
+  html, body { background: #12301a; color: #f4ecdc; font-family: "Bricolage Grotesque", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  .slab { font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+  .mono { font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+  .container-narrow { max-width: 1240px; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+  @media (min-width: 1024px) { .container-narrow { padding-left: 3rem; padding-right: 3rem; } }
+  .blue-rule { background: linear-gradient(90deg, transparent 0%, #d6ec8c 50%, transparent 100%); height: 1px; }
+  .double-rule { border-top: 2px solid #d6ec8c; border-bottom: 1px solid #d6ec8c; padding-top: 6px; }
+  .drop-cap::first-letter { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: 4.5em; line-height: 0.85; float: left; margin: 0.08em 0.14em 0 0; color: #d6ec8c; font-weight: 700; }
+  .badge-mono { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+</style>
+<style id="gu-design-system">/* Ground Up Insurance design system: tokens.json + components/bundle.css */
+:root{--bluebonnet: #d6ec8c;--bluebonnet-pale: #24482d;--caliche: #0a1d10;--covered: #8fdcbf;--covered-pale: #163a2d;--error: #ff9b8f;--focus: #d6ec8c;--gap: #f7a468;--gap-pale: #3d2614;--ink: #f4ecdc;--ink-muted: #b5c4b0;--line: #2b4a33;--line-strong: #5d7d64;--mesquite: #e8b85c;--oak: #d6ec8c;--oak-deep: #0a1d10;--on-oak: #10281a;--on-oak-deep: #f4ecdc;--on-soil: #f9f2e7;--on-stone: #16231a;--review: #ecc860;--review-pale: #3a3014;--sage: #93a670;--sage-pale: #24482d;--soil-bedrock: #eee8d7;--soil-clay: #9a5530;--soil-loam: #3a2a1d;--soil-stone: #d8ccae;--soil-topsoil: #6e4b31;--surface: #12301a;--surface-raised: #1a3d23;--surface-sunken: #0d2513;--font-display: "Bricolage Grotesque", "Helvetica Neue", system-ui, sans-serif;--font-sans: "Bricolage Grotesque", "Helvetica Neue", system-ui, sans-serif;--font-mono: "Bricolage Grotesque", "Helvetica Neue", system-ui, sans-serif;--space-1: 4px;--space-2: 8px;--space-3: 12px;--space-4: 16px;--space-5: 24px;--space-6: 32px;--space-7: 48px;--space-8: 72px;--space-9: 112px;--radius-sm: 4px;--radius-md: 8px;--radius-lg: 16px;--radius-ring: 999px;--shadow-raised: 0 1px 0 rgba(22,35,26,0.06), 0 10px 24px -14px rgba(22,35,26,0.35);}
+/* Ground Up Insurance — component styles. Every color comes from tokens.json. */
+body { margin: 0; background: var(--surface); color: var(--ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.6; }
+.gu-stage { padding: 20px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.gu-stage--col { flex-direction: column; align-items: stretch; }
+.gu-eyebrow { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-muted); margin: 0; }
+.gu-num { font-family: var(--font-mono); font-weight: 500; font-variant-numeric: tabular-nums; }
+.gu-example { font-size: 12px; color: var(--ink-muted); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* Button */
+.gu-btn { font: 600 16px/24px var(--font-sans); border-radius: var(--radius-md); padding: 12px 22px; border: 1.5px solid transparent; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; transition: background-color 160ms, border-color 160ms, transform 160ms; }
+.gu-btn--primary { background: var(--oak); color: var(--on-oak); }
+.gu-btn--primary:hover { background: var(--oak-deep); color: var(--on-oak-deep); }
+.gu-btn--secondary { background: transparent; color: var(--oak); border-color: var(--line-strong); }
+.gu-btn--secondary:hover { border-color: var(--oak); background: var(--sage-pale); }
+.gu-btn--phone { background: var(--oak-deep); color: var(--on-oak-deep); border-radius: var(--radius-ring); padding: 10px 20px 10px 12px; }
+.gu-btn--phone .gu-num { font-size: 15px; letter-spacing: 0.02em; }
+.gu-btn--phone .gu-dot { width: 26px; height: 26px; border-radius: var(--radius-ring); background: var(--sage); color: var(--on-stone); display: inline-grid; place-items: center; font-size: 13px; }
+.gu-btn[disabled] { opacity: 0.45; cursor: not-allowed; }
+.gu-link { color: var(--bluebonnet); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+
+/* Status glyphs + PerilChip */
+.gu-glyph { width: 14px; height: 14px; border-radius: var(--radius-ring); display: inline-block; flex: none; box-sizing: border-box; border: 2px solid currentColor; position: relative; }
+.gu-glyph--covered { background: currentColor; }
+.gu-glyph--covered::after { content: ""; position: absolute; left: 3px; top: 0.5px; width: 3px; height: 6px; border: solid var(--covered-pale); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.gu-glyph--review { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+.gu-peril { display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface-raised); padding: 6px 10px 6px 12px; }
+.gu-peril__name { font-weight: 600; font-size: 14px; }
+.gu-peril__measure { font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+.gu-status { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: var(--radius-sm); }
+.gu-status--covered { color: var(--covered); background: var(--covered-pale); }
+.gu-status--gap { color: var(--gap); background: var(--gap-pale); }
+.gu-status--review { color: var(--review); background: var(--review-pale); }
+
+/* CoverageStrata */
+.gu-strata { border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); max-width: 640px; }
+.gu-strata__layer { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-items: center; padding: 14px 20px; }
+.gu-strata__name { font: 400 20px/26px var(--font-display); }
+.gu-strata__meta { grid-column: 1; font-size: 13px; opacity: 0.9; }
+.gu-strata__limit { grid-row: 1 / span 2; grid-column: 2; font-family: var(--font-mono); font-weight: 500; font-size: 15px; text-align: right; font-variant-numeric: tabular-nums; }
+.gu-strata__layer--sage { background: var(--sage); color: var(--on-stone); }
+.gu-strata__layer--loam { background: var(--soil-loam); color: var(--on-soil); }
+.gu-strata__layer--topsoil { background: var(--soil-topsoil); color: var(--on-soil); }
+.gu-strata__layer--clay { background: var(--soil-clay); color: var(--on-soil); }
+.gu-strata__layer--stone { background: var(--soil-stone); color: var(--on-stone); }
+.gu-strata__layer--bedrock { background: var(--soil-bedrock); color: var(--on-stone); padding-block: 20px; }
+.gu-strata__layer--gap { background: var(--gap-pale); color: var(--gap); border-top: 2px dashed var(--gap); border-bottom: 2px dashed var(--gap); }
+.gu-strata__layer--gap .gu-strata__meta { color: var(--ink); opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .gu-strata__layer { animation: gu-settle 240ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .gu-strata__layer:nth-last-child(2) { animation-delay: 60ms; } .gu-strata__layer:nth-last-child(3) { animation-delay: 120ms; }
+  .gu-strata__layer:nth-last-child(4) { animation-delay: 180ms; } .gu-strata__layer:nth-last-child(5) { animation-delay: 240ms; }
+  .gu-strata__layer:nth-last-child(6) { animation-delay: 300ms; }
+}
+@keyframes gu-settle { from { transform: translateY(-8px); opacity: 0.4; } to { transform: none; opacity: 1; } }
+.gu-horizon { display: grid; gap: 0; }
+.gu-horizon span { display: block; }
+
+/* DeclarationsSheet */
+.gu-dec { background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-md); box-shadow: var(--shadow-raised); max-width: 560px; overflow: hidden; }
+.gu-dec__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 18px 22px; border-bottom: 1px solid var(--line); }
+.gu-dec__title { font: 400 22px/28px var(--font-display); color: var(--oak); margin: 2px 0 0; }
+.gu-dec__ref { text-align: right; font-size: 13px; color: var(--ink-muted); }
+.gu-dec table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.gu-dec th, .gu-dec td { padding: 10px 22px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+.gu-dec th { font-size: 12px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-muted); font-weight: 600; background: var(--surface-sunken); }
+.gu-dec td.gu-num { text-align: right; white-space: nowrap; }
+.gu-dec .gu-letter { font-family: var(--font-mono); font-weight: 500; color: var(--oak); width: 1.5em; padding-right: 0; }
+.gu-dec .gu-key { box-shadow: inset 0 -3px 0 var(--mesquite); }
+.gu-dec__sub { display: block; font-size: 13px; color: var(--ink-muted); }
+
+/* GrowthRings */
+.gu-rings { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; }
+.gu-rings svg { width: 168px; height: 168px; flex: none; }
+.gu-rings .r-done { fill: none; stroke: var(--oak); }
+.gu-rings .r-now { fill: none; stroke: var(--mesquite); }
+.gu-rings .r-next { fill: none; stroke: var(--line-strong); stroke-dasharray: 2 6; stroke-linecap: round; }
+.gu-rings .r-core { fill: var(--sage-pale); }
+.gu-rings .r-grain { fill: none; stroke: var(--line); }
+.gu-rings ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; min-width: 0; flex: 1 1 220px; }
+.gu-rings li { display: grid; grid-template-columns: 22px 1fr; gap: 2px 10px; }
+.gu-rings li b { font-weight: 600; }
+.gu-rings li span { grid-column: 2; font-size: 14px; color: var(--ink-muted); }
+.gu-rings .k { grid-row: 1 / span 2; width: 12px; height: 12px; margin-top: 6px; border-radius: var(--radius-ring); border: 3px solid var(--line-strong); box-sizing: border-box; }
+.gu-rings .k--done { border-color: var(--oak); background: var(--oak); }
+.gu-rings .k--now { border-color: var(--mesquite); }
+
+/* QuoteField */
+.gu-field { display: grid; gap: 8px; max-width: 320px; }
+.gu-field label { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink); }
+.gu-field input { font: 500 16px/24px var(--font-sans); color: var(--ink); background: var(--surface-raised); border: 1.5px solid var(--line-strong); border-radius: var(--radius-sm); padding: 10px 12px; }
+.gu-field input.gu-num { font-family: var(--font-mono); }
+.gu-field input:hover { border-color: var(--oak); }
+.gu-field input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-color: var(--oak); }
+.gu-field__help { font-size: 14px; line-height: 20px; color: var(--ink-muted); margin: 0; }
+.gu-field--error input { border-color: var(--error); }
+.gu-field--error .gu-field__help { color: var(--error); font-weight: 500; }
+
+/* LineCard */
+.gu-lines { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.gu-line { background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 22px; display: grid; gap: 10px; align-content: start; text-decoration: none; color: var(--ink); transition: background-color 160ms, box-shadow 160ms; }
+.gu-line:hover { background: var(--sage-pale); box-shadow: var(--shadow-raised); }
+.gu-line h3 { font: 400 24px/30px var(--font-display); color: var(--oak); margin: 0; }
+.gu-line p { margin: 0; font-size: 15px; line-height: 24px; color: var(--ink-muted); }
+.gu-line .gu-link { font-size: 15px; margin-top: 4px; }
+.gu-line__layers { display: grid; gap: 2px; width: 44px; }
+.gu-line__layers i { display: block; height: 3px; border-radius: 1px; }
+
+/* FaqItem */
+.gu-faq { border-top: 1px solid var(--line); max-width: 680px; }
+.gu-faq details { border-bottom: 1px solid var(--line); }
+.gu-faq summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 40px 1fr 20px; gap: 12px; align-items: baseline; padding: 18px 4px; font: 400 20px/26px var(--font-display); color: var(--ink); }
+.gu-faq summary::-webkit-details-marker { display: none; }
+.gu-faq summary .gu-num { font-size: 13px; color: var(--ink-muted); }
+.gu-faq summary::after { content: "+"; font: 400 22px/1 var(--font-sans); color: var(--oak); }
+.gu-faq details[open] summary::after { content: "\2212"; }
+.gu-faq details[open] { background: var(--surface-raised); }
+.gu-faq .gu-faq__a { padding: 0 4px 20px 56px; margin: 0; max-width: 60ch; }
+
+body{background:var(--surface);color:var(--ink);font-family:var(--font-sans)}
+h1,h2,.serif,.slab,.display{font-family:var(--font-display)!important;font-weight:300!important;letter-spacing:-0.035em;text-wrap:balance;font-optical-sizing:auto}
+h1{font-size:clamp(46px,6.6vw,96px)!important;line-height:0.96!important;letter-spacing:-0.045em}
+h2{line-height:1.02}
+em.gu-accent,h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif!important;font-style:italic;font-weight:400;letter-spacing:-0.01em;color:var(--oak)}
+.gu-strata__name,.gu-line h3,.gu-faq summary,.gu-dec__title{font-family:var(--font-display);font-weight:400;letter-spacing:-0.025em}
+.gu-line h3{font-size:28px;line-height:30px}
+.gu-strata__name{font-size:22px;line-height:26px}
+.gu-faq summary{font-size:22px;line-height:28px}
+body{letter-spacing:-0.01em}
+.mono,.badge-mono,.gu-num,.gu-strata__limit,.gu-peril__measure,.gu-field input.gu-num{font-family:var(--font-sans)!important;font-variant-numeric:tabular-nums lining-nums;font-feature-settings:"tnum" 1;font-weight:500;letter-spacing:-0.01em}
+.badge-mono{letter-spacing:0.08em}
+.gu-btn--phone .gu-num{font-size:16px;font-weight:600;letter-spacing:-0.005em}
+h2:not([class*="text-"]){color:var(--ink)}
+/* Forest palette: map the shells' light utility classes onto the strong palette */
+.bg-white,[class*="bg-white/"]{background-color:var(--surface-raised)!important}
+.bg-ink{background-color:var(--oak-deep)!important}
+.bg-client,.bg-client-deep,.bg-clientDeep,.bg-navy{background-color:var(--oak)!important}
+.bg-client,.bg-client :where(*:not(.gu-btn,.gu-btn *,.gu-peril,.gu-peril *,.gu-status,.gu-status *)){color:var(--on-oak)!important}
+.bg-client [class*="bg-ink"],.bg-client [class*="bg-ink"] *,.bg-client [class*="bg-client-deep"],.bg-client [class*="bg-client-deep"] *,
+.bg-client [class*="bg-clientDeep"],.bg-client [class*="bg-clientDeep"] *,.bg-client [class*="bg-white"],.bg-client [class*="bg-white"] *{color:var(--ink)!important}
+.gu-peril{color:var(--ink)}
+.bg-client .gu-peril{background:var(--on-oak)!important;border-color:transparent!important;color:var(--ink)}
+.hover\:bg-client-deep:hover,.hover\:bg-clientDeep:hover{background-color:#c2da6c!important}
+.text-white{color:var(--ink)}
+[class*="text-clientDeep"],[class*="text-client-deep"],[class*="text-navyDeep"],[class*="text-navy"]{color:var(--oak)!important}
+[class*="border-clientDeep"],[class*="border-client-deep"]{border-color:var(--oak)!important}
+[class*="text-cream"]{color:rgba(244,236,220,.88)!important}
+.text-cream{color:var(--ink)!important}
+.hover\:bg-navy:hover{background-color:var(--surface-raised)!important}
+.bg-client .gu-btn--primary{background:var(--on-oak)!important;color:var(--oak)!important}
+.gu-line h3,.gu-strata__name{color:inherit}
+.gu-line h3{color:var(--ink)}
+.gu-btn--primary:hover{background:#c2da6c;color:var(--on-oak)}
+.gu-btn--phone{background:var(--surface-raised);border:1px solid var(--line-strong);color:var(--ink)}
+.gu-btn--phone .gu-dot{background:var(--oak);color:var(--on-oak)}
+.gu-link{color:var(--oak)}
+::selection{background:var(--oak);color:var(--on-oak)}
+.gu-hero-bg{position:relative;isolation:isolate}
+.gu-hero-bg::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(55% 45% at 85% 8%,rgba(214,236,140,.14),transparent 62%),radial-gradient(45% 40% at 0% 100%,rgba(232,184,92,.12),transparent 60%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='420' viewBox='0 0 640 420'%3E%3Cg fill='none' stroke='%23f4ecdc' stroke-opacity='.07' stroke-width='1.2'%3E%3Cpath d='M-20 300c80-40 150-10 230-50s150-120 260-90 150 60 200 40'/%3E%3Cpath d='M-20 330c90-40 160-5 240-45s160-110 255-82 140 58 190 40'/%3E%3Cpath d='M-20 360c95-35 170 0 250-38s165-98 250-72 130 55 185 38'/%3E%3Cpath d='M-20 390c100-30 180 5 260-30s170-85 245-62 125 50 180 36'/%3E%3Cpath d='M-20 420c105-25 190 10 270-22s175-72 240-52 120 45 175 32'/%3E%3Cpath d='M-20 120c60 30 120 10 180-20s140-60 210-30 120 70 290 30'/%3E%3Cpath d='M-20 90c65 30 130 8 190-22s145-55 215-26 120 64 275 26'/%3E%3Cpath d='M-20 60c70 28 140 6 200-24s150-50 220-22 120 58 260 22'/%3E%3Cellipse cx='470' cy='210' rx='70' ry='34'/%3E%3Cellipse cx='470' cy='210' rx='40' ry='18'/%3E%3C/g%3E%3C/svg%3E") center/cover}
+.mono,.badge-mono,.gu-num{font-family:var(--font-mono)}
+.text-cream{color:var(--caliche)}
+html,body{overflow-x:clip}
+.gu-link,footer a{overflow-wrap:anywhere}
+@media (max-width:767px){header nav > a:not(:last-child){display:none}}
+.gu-wordmark{font:500 24px/26px var(--font-display);letter-spacing:-0.035em;color:var(--ink)}
+.gu-band-deep{background:var(--oak-deep)!important;color:var(--on-oak-deep)}
+a:not(.gu-btn):not(.gu-line):focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.gu-horizon-rule{display:grid;height:8px;grid-template-rows:3px 2px 2px 1px}
+.gu-horizon-rule i{display:block}
+@media (prefers-reduced-motion:no-preference){
+  .gu-settle{opacity:0;transform:translateY(8px);transition:opacity 240ms cubic-bezier(0.2,0.7,0.2,1),transform 240ms cubic-bezier(0.2,0.7,0.2,1)}
+  .gu-settle.is-in{opacity:1;transform:none}
+  .gu-rings svg circle.r-done,.gu-rings svg circle.r-now{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);transition:stroke-dashoffset 700ms cubic-bezier(0.2,0.7,0.2,1)}
+  .gu-rings.is-in svg circle.r-done,.gu-rings.is-in svg circle.r-now{stroke-dashoffset:0}
+  .gu-rings.is-in svg circle.r-now{transition-delay:240ms}
+}
+/* Ground Up sections kit: interactive, animated versions of the design-system components.
+   Every motion has a still fallback under prefers-reduced-motion. */
+:root{--gu-ease:cubic-bezier(0.2,0.7,0.2,1)}
+
+/* ---------- Coverage ground (CoverageStrata, live) ---------- */
+.gu-ground{display:grid;gap:14px}
+.gu-ground__hint{margin:0;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:var(--ink-muted)}
+.gu-ground__pulse{width:8px;height:8px;border-radius:999px;background:var(--mesquite);flex:none}
+.gu-strata--live{overflow:visible!important;border:0!important;display:grid;gap:4px}
+.gu-strata--live .gu-strata__layer{animation:none!important;cursor:pointer;border-radius:10px;position:relative;
+  transition:transform 420ms var(--gu-ease),opacity 420ms var(--gu-ease),filter 320ms,box-shadow 320ms}
+.gu-strata--live .gu-strata__layer:hover{transform:translateX(6px)}
+.gu-strata--live.has-active .gu-strata__layer:not(.is-active){opacity:.5;filter:saturate(.7)}
+.gu-strata--live .gu-strata__layer.is-active{transform:scale(1.03);box-shadow:var(--shadow-raised);z-index:1}
+.gu-strata--live .gu-strata__layer:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.gu-ground__caption{min-height:104px;padding:18px 20px;border-radius:12px;background:var(--surface-raised);border:1px solid var(--line);display:grid;gap:4px;align-content:start}
+.gu-ground__caption.is-gap{background:var(--gap-pale);border-color:var(--gap)}
+.gu-ground__depth{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted)}
+.gu-ground__caption strong{font-family:var(--font-display);font-weight:400;font-size:28px;line-height:32px;letter-spacing:-.03em;color:var(--oak)}
+.gu-ground__caption.is-gap strong{color:var(--gap)}
+.gu-ground__caption > span:last-of-type{font-size:15px;line-height:22px;color:var(--ink)}
+.gu-ground__fix{margin-top:6px;font-weight:600;color:var(--gap);text-decoration:underline;text-underline-offset:3px;justify-self:start}
+.gu-ground__legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0;padding:0;list-style:none;font-size:13px;color:var(--ink-muted)}
+.gu-ground__legend li{display:flex;align-items:center;gap:6px}
+@media (prefers-reduced-motion:no-preference){
+  .gu-strata--live.is-waiting .gu-strata__layer{opacity:0;transform:translateY(-36px)}
+  .gu-ground__pulse{animation:gu-pulse 1.6s var(--gu-ease) 3}
+  .gu-strata--live .gu-strata__layer--gap.is-active{animation:gu-breathe 1.4s ease-in-out 2!important}
+}
+@keyframes gu-pulse{0%,100%{box-shadow:0 0 0 0 rgba(176,122,28,.45)}70%{box-shadow:0 0 0 10px rgba(176,122,28,0)}}
+@keyframes gu-breathe{50%{background:var(--gap-pale);box-shadow:0 0 0 6px var(--gap-pale)}}
+
+/* ---------- Texas weather tiles (PerilChip, live) ---------- */
+.gu-weather{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px!important}
+.gu-weather .gu-peril{display:grid!important;grid-template-columns:1fr;justify-items:start;gap:4px;padding:14px 14px 12px!important;border-radius:12px!important;
+  border:1px solid var(--line)!important;background:var(--surface-raised);transition:transform 320ms var(--gu-ease),box-shadow 320ms}
+.gu-weather .gu-peril:hover{transform:translateY(-4px);box-shadow:var(--shadow-raised)}
+.gu-weather .gu-peril__name{font-family:var(--font-display);font-size:19px;font-weight:400;letter-spacing:-.02em;line-height:22px}
+.gu-weather .gu-peril__measure{font-size:14px;color:var(--ink-muted)}
+.gu-weather .gu-status{margin-top:6px}
+.gu-wx{width:44px;height:44px;margin-bottom:6px;overflow:visible}
+.gu-wx .c{fill:var(--sage-pale);stroke:var(--oak);stroke-width:1.5;stroke-linejoin:round}
+.gu-wx .s{fill:none;stroke:var(--oak);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.gu-wx .d{fill:var(--oak)}
+.gu-wx .w{fill:none;stroke:var(--bluebonnet);stroke-width:1.8;stroke-linecap:round}
+.gu-weather__legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0 0;padding:0;list-style:none;font-size:13px;color:var(--ink-muted)}
+.gu-weather__legend li{display:flex;align-items:center;gap:6px}
+@media (prefers-reduced-motion:no-preference){
+  .gu-weather.is-in .gu-wx--hail .d{animation:gu-fall 1.1s cubic-bezier(.5,0,.8,.6) 3}
+  .gu-weather.is-in .gu-wx--hail .d:nth-of-type(2){animation-delay:.25s}
+  .gu-weather.is-in .gu-wx--hail .d:nth-of-type(3){animation-delay:.5s}
+  .gu-weather.is-in .gu-wx--wind .s{stroke-dasharray:6 40;animation:gu-gust 1.4s linear 3}
+  .gu-weather.is-in .gu-wx--wind .s:nth-of-type(2){animation-delay:.2s}
+  .gu-weather.is-in .gu-wx--flood .w{animation:gu-wave 1.6s ease-in-out 3}
+  .gu-weather.is-in .gu-wx--tornado g{transform-origin:24px 30px;animation:gu-sway 1.2s ease-in-out 3}
+  .gu-weather.is-in .gu-wx--quake .s{stroke-dasharray:80;stroke-dashoffset:80;animation:gu-draw 1.2s var(--gu-ease) forwards}
+  .gu-weather.is-in .gu-wx--freeze g{transform-origin:24px 24px;animation:gu-spin 2.4s var(--gu-ease) 1}
+  .gu-weather .gu-peril:hover .gu-wx *{animation-iteration-count:infinite!important}
+}
+@keyframes gu-fall{0%{transform:translateY(-4px);opacity:0}20%{opacity:1}100%{transform:translateY(14px);opacity:0}}
+@keyframes gu-gust{from{stroke-dashoffset:46}to{stroke-dashoffset:0}}
+@keyframes gu-wave{50%{transform:translateY(-4px)}}
+@keyframes gu-sway{25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+@keyframes gu-draw{to{stroke-dashoffset:0}}
+@keyframes gu-spin{to{transform:rotate(60deg)}}
+
+/* ---------- Growth rings (GrowthRings, live) ---------- */
+.gu-rings--live svg circle{transition:stroke-dashoffset 900ms var(--gu-ease),stroke 320ms,fill 480ms}
+.gu-rings--live .r-core{transition:fill 480ms var(--gu-ease),transform 480ms var(--gu-ease);transform-origin:center;transform-box:fill-box}
+.gu-rings--live.is-complete .r-core{fill:var(--oak)!important;transform:scale(1.08)}
+.gu-rings__check{opacity:0;transition:opacity 320ms 200ms;fill:none;stroke:var(--on-oak);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.gu-rings--live.is-complete .gu-rings__check{opacity:1}
+.gu-rings--live li{cursor:pointer;border-radius:8px;padding:6px 8px;margin:-6px -8px;transition:background-color 320ms,opacity 320ms}
+.gu-rings--live li:hover{background:var(--sage-pale)}
+.gu-rings--live li.is-later{opacity:.45}
+.gu-rings--live li.is-current{background:var(--sage-pale)}
+.gu-rings--live li:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.gu-rings--live .k{transition:border-color 320ms,background-color 320ms,transform 320ms}
+.gu-rings--live li.is-current .k{transform:scale(1.3)}
+
+/* ---------- Line cards, horizon, headings, FAQ ---------- */
+.gu-line{transition:background-color 200ms,box-shadow 200ms,transform 320ms var(--gu-ease)!important}
+.gu-line:hover{transform:translateY(-4px)}
+.gu-line__layers{transition:width 420ms var(--gu-ease)}
+.gu-line:hover .gu-line__layers{width:72px!important}
+.gu-word{display:inline-block}
+@media (prefers-reduced-motion:no-preference){
+  .gu-horizon-rule i{transform:scaleX(0);transform-origin:left center;transition:transform 900ms var(--gu-ease)}
+  .gu-horizon-rule.is-in i{transform:none}
+  .gu-horizon-rule.is-in i:nth-child(2){transition-delay:120ms}
+  .gu-horizon-rule.is-in i:nth-child(3){transition-delay:240ms}
+  .gu-horizon-rule.is-in i:nth-child(4){transition-delay:360ms}
+  .gu-split .gu-word{opacity:0;transform:translateY(14px);transition:opacity 420ms var(--gu-ease),transform 420ms var(--gu-ease)}
+  .gu-split.is-in .gu-word{opacity:1;transform:none}
+}
+
+/* ---------- Hero headline entrance ---------- */
+.gu-mask{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.12em;margin-bottom:-.12em}
+.gu-rise{display:inline-block}
+.gu-accent-wrap{position:relative;display:inline-block}
+.gu-root-line{position:absolute;left:-2%;bottom:-.24em;width:104%;height:.28em;overflow:visible;pointer-events:none}
+.gu-root-line path{fill:none;stroke:var(--mesquite);stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke}
+@media (prefers-reduced-motion:no-preference){
+  .gu-hero-anim .gu-rise{transform:translateY(108%);transition:transform 900ms cubic-bezier(0.16,1,0.3,1)}
+  .gu-hero-anim.is-go .gu-rise{transform:none}
+  .gu-hero-anim .gu-root-line path{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);transition:stroke-dashoffset 1100ms cubic-bezier(0.65,0,0.35,1)}
+  .gu-hero-anim.is-drawn .gu-root-line path{stroke-dashoffset:0}
+  .gu-hero-after{opacity:0;transform:translateY(18px);transition:opacity 700ms var(--gu-ease),transform 700ms var(--gu-ease)}
+  .gu-hero-after.is-in{opacity:1;transform:none}
+}
+
+/* ---------- Scroll companion ---------- */
+.gu-progress{position:fixed;left:0;top:0;height:3px;width:100%;z-index:60;transform-origin:left center;transform:scaleX(0);
+  background:linear-gradient(90deg,var(--sage),var(--oak));pointer-events:none}
+.gu-progress::after{content:"";position:absolute;right:-4px;top:-3px;width:9px;height:9px;border-radius:999px;background:var(--mesquite)}
+.gu-parallax{will-change:transform}
+@media (prefers-reduced-motion:no-preference){
+  .gu-cascade > *{opacity:0;transform:translateY(28px);transition:opacity 700ms var(--gu-ease),transform 800ms cubic-bezier(0.16,1,0.3,1)}
+  .gu-cascade.is-in > *{opacity:1;transform:none}
+  .gu-lift{opacity:0;transform:translateY(36px) scale(.985);transition:opacity 800ms var(--gu-ease),transform 900ms cubic-bezier(0.16,1,0.3,1)}
+  .gu-lift.is-in{opacity:1;transform:none}
+}
+html{scroll-padding-top:120px}
+
+/* ---------- Header + tabs ---------- */
+header{position:sticky!important;top:0;z-index:40;background:color-mix(in srgb,var(--surface) 88%,transparent)!important;
+  -webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);transition:box-shadow 320ms,padding 320ms}
+header > div{transition:padding 320ms var(--gu-ease)}
+header.is-scrolled{box-shadow:0 1px 0 var(--line),0 12px 30px -24px rgba(22,35,26,.35)}
+header.is-scrolled > div{padding-top:10px!important;padding-bottom:10px!important}
+.gu-tabs{position:relative;display:flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:var(--surface-sunken);border:1px solid var(--line)}
+.gu-tabs a{position:relative;z-index:1;padding:8px 16px!important;border-radius:999px;font-size:14px;font-weight:500;color:var(--ink-muted)!important;
+  white-space:nowrap;text-decoration:none;transition:color 280ms}
+.gu-tabs a + a::before{content:"";position:absolute;left:-1px;top:30%;height:40%;width:1px;background:var(--line-strong);opacity:.5;transition:opacity 280ms}
+.gu-tabs a.is-active,.gu-tabs a:hover{color:var(--oak)!important}
+.gu-tabs a.is-active::before,.gu-tabs a.is-active + a::before,.gu-tabs a:hover::before,.gu-tabs a:hover + a::before{opacity:0}
+.gu-tabs__pill{position:absolute;z-index:0;top:4px;bottom:4px;left:0;width:0;border-radius:999px;background:var(--surface-raised);
+  box-shadow:0 1px 2px rgba(22,35,26,.08),0 6px 16px -10px rgba(22,35,26,.35);transition:transform 480ms cubic-bezier(0.16,1,0.3,1),width 480ms cubic-bezier(0.16,1,0.3,1),opacity 240ms;opacity:0}
+.gu-tabs.has-pill .gu-tabs__pill{opacity:1}
+.gu-tabs a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media (max-width:767px){
+  header nav{flex-wrap:wrap;width:100%;gap:10px!important}
+  .gu-tabs{order:2;width:100%;overflow-x:auto;scrollbar-width:none;border-radius:14px}
+  .gu-tabs::-webkit-scrollbar{display:none}
+  .gu-tabs a{padding:8px 12px!important;font-size:13px}
+}
+
+/* ---------- Photo band: one photo per part of life, drifting sideways with the scroll ---------- */
+.gu-photoband{padding:72px 0 80px;background:var(--surface);overflow:hidden}
+.gu-photoband__head{max-width:1240px;margin:0 auto 28px;padding:0 1.5rem;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+@media (min-width:1024px){.gu-photoband__head{padding:0 3rem}}
+.gu-photoband__hint{margin:0;font-family:var(--font-display);font-weight:300;font-size:clamp(24px,3vw,34px);letter-spacing:-.03em;color:var(--ink)}
+.gu-photoband__viewport{overflow:hidden}
+.gu-photoband__track{display:flex;gap:16px;padding:0 1.5rem;width:max-content;will-change:transform}
+.gu-photoband figure{position:relative;margin:0;width:clamp(240px,26vw,340px);aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:var(--surface-raised);flex:none}
+.gu-photoband figure:nth-child(even){margin-top:48px}
+.gu-photoband img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04);transition:transform 900ms cubic-bezier(0.16,1,0.3,1),filter 600ms;filter:saturate(.9)}
+.gu-photoband figure:hover img{transform:scale(1.09);filter:saturate(1.05)}
+.gu-photoband figcaption{position:absolute;inset:auto 0 0 0;padding:56px 18px 18px;display:grid;gap:2px;
+  background:linear-gradient(to top,rgba(8,22,12,.88),rgba(8,22,12,0));color:var(--ink)}
+.gu-photoband figcaption b{font-family:var(--font-display);font-weight:400;font-size:24px;letter-spacing:-.03em}
+.gu-photoband figcaption span{font-size:14px;color:var(--ink-muted)}
+@media (max-width:767px){
+  .gu-photoband__viewport{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .gu-photoband__viewport::-webkit-scrollbar{display:none}
+  .gu-photoband figure{scroll-snap-align:start;width:72vw}
+  .gu-photoband figure:nth-child(even){margin-top:0}
+  .gu-photoband__track{transform:none!important}
+}
+/* single mood photo with a small tag */
+.gu-photo{position:relative}
+.gu-photo__tag{position:absolute;left:14px;bottom:14px;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  background:rgba(8,22,12,.72);color:var(--ink);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+@media (prefers-reduced-motion:no-preference){
+  .gu-photoband figure{opacity:0;transform:translateY(40px);transition:opacity 800ms var(--gu-ease),transform 900ms cubic-bezier(0.16,1,0.3,1)}
+  .gu-photoband.is-in figure{opacity:1;transform:none}
+  .gu-photoband.is-in figure:nth-child(2){transition-delay:90ms}.gu-photoband.is-in figure:nth-child(3){transition-delay:180ms}
+  .gu-photoband.is-in figure:nth-child(4){transition-delay:270ms}.gu-photoband.is-in figure:nth-child(5){transition-delay:360ms}
+  .gu-photoband.is-in figure:nth-child(6){transition-delay:450ms}
+}
+</style>
+</head>
+<body class="text-ink antialiased">
+
+<!-- Pitch banner -->
+<div class="bg-navyDeep text-white text-[13px]">
+  <div class="container-narrow py-3 flex items-center justify-between gap-4 flex-wrap">
+    <div class="flex items-center gap-3">
+      <span class="px-2.5 py-1 rounded-full bg-clientLight/25 text-clientLight text-[11px] font-semibold tracking-widest uppercase">Concept C · Premium</span>
+      <span class="text-white/70">$3,500 · 6 to 8 weeks · 15 pages</span>
+    </div>
+    <div class="flex items-center gap-3 text-[12px]">
+      <a href="index.html" class="text-white/80 hover:text-white">← Back to proposal</a>
+      <span class="text-white/30">·</span>
+      <a href="concept-a-essential.html" class="text-white/80 hover:text-white">Concept A</a>
+      <a href="concept-b-growth.html" class="text-white/80 hover:text-white">Concept B</a>
+    </div>
+  </div>
+</div>
+
+<!-- Top header -->
+<header class="border-b-2 border-client/30 bg-white sticky top-0 z-30">
+  <div class="container-narrow py-5 flex items-center justify-between flex-wrap gap-4">
+    <a href="#" class="flex items-center gap-4">
+      <div>
+        <div class="gu-wordmark">Ground Up <span class="text-client">Insurance</span></div>
+        <div class="mono text-[10px] text-muted mt-1.5 tracking-widest">Family driven · client focused</div>
+      </div>
+    </a>
+    <nav class="flex items-center gap-8 text-[14px]">
+      <a href="#services" class="text-ink/75 hover:text-ink font-semibold">Services</a>
+      <a href="#process" class="text-ink/75 hover:text-ink font-semibold">Process</a>
+      <a href="#industries" class="text-ink/75 hover:text-ink font-semibold">Business lines</a>
+      <a href="#letter" class="text-ink/75 hover:text-ink font-semibold">About Emily &amp; Tamara</a>
+      <a href="#timeline" class="text-ink/75 hover:text-ink font-semibold">Our story</a>
+      <a href="#contact" class="px-5 py-2.5 rounded-sm bg-client text-white font-semibold hover:bg-clientDeep transition text-[13px]">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ════════ Hero · layered ground ════════ -->
+<section class="bg-white relative overflow-hidden">
+  <div class="container-narrow py-24">
+    <div class="grid lg:grid-cols-12 gap-16 items-center">
+      <div class="lg:col-span-7">
+        <div class="flex items-center gap-4 mb-8">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-client"><path d="M12 2L13.5 8L20 8.5L15 13L16.5 19.5L12 16L7.5 19.5L9 13L4 8.5L10.5 8L12 2Z" fill="currentColor" opacity="0.7"/></svg>
+          <span class="gu-eyebrow">Personal insurance</span>
+          <span class="w-12 h-px bg-client"></span>
+          <span class="gu-eyebrow">San Antonio, Texas</span>
+        </div>
+        <h1 class="slab text-[60px] md:text-[80px] lg:text-[96px] leading-[0.98] tracking-tight text-ink">Insurance, built <span class="text-client">from the <em class="gu-accent">ground up</em></span>.</h1>
+        <p class="mt-10 text-[19px] text-muted leading-relaxed max-w-[55ch]">Your life first. Then the coverage.</p>
+        <div class="mt-10 flex items-center gap-3 flex-wrap">
+          <a href="#contact" class="gu-btn gu-btn--primary">Get a quote</a>
+          <a class="gu-btn gu-btn--phone" href="tel:+18308309885"><span class="gu-dot" aria-hidden="true">&#9742;</span><span class="gu-num">(830) 830-9885</span></a>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <p class="gu-eyebrow mb-4">Coverage, layer by layer</p>
+        <div class="gu-strata" role="list" aria-label="Coverage layers, top to bottom">
+          <div class="gu-strata__layer gu-strata__layer--sage" role="listitem">
+            <span class="gu-strata__name">Umbrella</span>
+            <span class="gu-strata__meta">Extra liability when a claim outgrows your policy.</span>
+            <span class="gu-strata__limit">Your money</span>
+          </div>
+          <div class="gu-strata__layer gu-strata__layer--loam" role="listitem">
+            <span class="gu-strata__name">Life</span>
+            <span class="gu-strata__meta">Your family keeps going, even without you.</span>
+            <span class="gu-strata__limit">Your people</span>
+          </div>
+          <div class="gu-strata__layer gu-strata__layer--topsoil" role="listitem">
+            <span class="gu-strata__name">Wind and hail</span>
+            <span class="gu-strata__meta">Built for Texas storm season.</span>
+            <span class="gu-strata__limit">Texas weather</span>
+          </div>
+          <div class="gu-strata__layer gu-strata__layer--clay" role="listitem">
+            <span class="gu-strata__name">Homeowners</span>
+            <span class="gu-strata__meta">Your home and everything in it.</span>
+            <span class="gu-strata__limit">Your home</span>
+          </div>
+          <div class="gu-strata__layer gu-strata__layer--bedrock" role="listitem">
+            <span class="gu-strata__name">Auto</span>
+            <span class="gu-strata__meta">Your car, your passengers, the road ahead.</span>
+            <span class="gu-strata__limit">On the move</span>
+          </div>
+          <div class="gu-strata__layer gu-strata__layer--gap" role="listitem">
+            <span class="gu-strata__name">Flood <span class="gu-status gu-status--gap"><i class="gu-glyph" aria-hidden="true"></i>Usually excluded</span></span>
+            <span class="gu-strata__meta">Standard homeowners policies usually leave it out.</span>
+            <span class="gu-strata__limit">&mdash;</span>
+          </div>
+        </div>
+        <p class="mt-3"><span class="gu-example">An example household. Your layers will differ.</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="absolute top-1/2 -right-32 w-[400px] h-[400px] rounded-full bg-client/8 blur-3xl pointer-events-none"></div>
+</section>
+
+<div class="double-rule mx-auto" style="max-width:1240px"></div>
+
+<!-- ════════ Trust strip ════════ -->
+<section class="bg-navyDeep text-white py-10">
+  <div class="container-narrow">
+    <div class="flex items-center justify-between gap-8 flex-wrap">
+      <p class="mono text-[10px] uppercase tracking-[0.25em] text-clientLight">Who we are</p>
+      <div class="flex items-center gap-8 flex-wrap text-[13px] text-white/80">
+        <span class="slab text-base">Emily &amp; Tamara, <em class="text-clientLight not-italic">founders</em></span>
+        <span class="text-clientLight/40">·</span>
+        <span>Woman-owned</span>
+        <span class="text-clientLight/40">·</span>
+        <span>Family-led</span>
+        <span class="text-clientLight/40">·</span>
+        <span>Independent agency</span>
+        <span class="text-clientLight/40">·</span>
+        <span>Handpicked partners</span>
+        <span class="text-clientLight/40">·</span>
+        <span>Rooted in Texas</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="gu-photoband" aria-label="Every part of life, covered">
+  <div class="gu-photoband__head"><p class="gu-eyebrow">Every part of life, covered</p><p class="gu-photoband__hint">One agency for all of it.</p></div>
+  <div class="gu-photoband__viewport"><div class="gu-photoband__track">
+    <figure><img src="assets/photos/home.jpg" alt="A gray farmhouse with a wide porch under old trees" loading="lazy"><figcaption><b>Your home</b><span>Everything under your roof.</span></figcaption></figure>
+    <figure><img src="assets/photos/people.jpg" alt="A family playing in a field at golden hour" loading="lazy"><figcaption><b>Your people</b><span>The ones you love.</span></figcaption></figure>
+    <figure><img src="assets/photos/pets.jpg" alt="A brown and white dog standing in green grass" loading="lazy"><figcaption><b>Your pets</b><span>Vet bills shouldn't decide care.</span></figcaption></figure>
+    <figure><img src="assets/photos/road.jpg" alt="A long straight road under a big cloudy sky" loading="lazy"><figcaption><b>On the move</b><span>The road ahead, covered.</span></figcaption></figure>
+    <figure><img src="assets/photos/weather.jpg" alt="Storm clouds gathering over an open field" loading="lazy"><figcaption><b>Texas weather</b><span>Hail, wind, flood, tornado.</span></figcaption></figure>
+    <figure><img src="assets/photos/money.jpg" alt="A couple reading a document together in their kitchen" loading="lazy"><figcaption><b>Your money</b><span>What you've earned, protected.</span></figcaption></figure>
+  </div></div>
+</section>
+
+<!-- ════════ Letter from Emily & Tamara ════════ -->
+<section id="letter" class="bg-white py-24">
+  <div class="container-narrow">
+    <div class="grid lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-3">
+        <div class="flex items-center gap-2 mb-4">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" class="text-client"><path d="M12 2L13.5 8L20 8.5L15 13L16.5 19.5L12 16L7.5 19.5L9 13L4 8.5L10.5 8L12 2Z"/></svg>
+          <p class="gu-eyebrow">A letter</p>
+        </div>
+        <h2 class="slab text-4xl leading-tight">From the sisters.</h2>
+        <p class="mt-4 text-[13px] text-muted leading-relaxed">Why Ground Up exists.</p>
+        <div class="mt-8 p-5 bg-paper rounded-sm ring-1 ring-client/20">
+          <p class="gu-eyebrow mb-2">Reading time</p>
+          <p class="slab text-2xl text-ink"><span class="gu-num">20</span> seconds</p>
+        </div>
+      </div>
+      <div class="lg:col-span-9 max-w-[60ch]">
+        <p class="slab text-[26px] leading-[1.5] text-ink/90">
+          We're sisters. We built Ground Up Insurance around one idea: family driven, client focused.
+        </p>
+        <p class="mt-6 text-[18px] leading-[1.7] text-ink/85">
+          As an independent agency, we don't push one company's policy.
+        </p>
+        <p class="mt-6 text-[18px] leading-[1.7] text-ink/85">
+          We compare options from partners we handpicked for transparency and integrity. Then we help you choose.
+        </p>
+        <p class="mt-6 text-[18px] leading-[1.7] text-ink/85">
+          Human advice, modern tools. Tell us what you're protecting. We'll take it from there.
+        </p>
+        <div class="mt-10 flex items-center gap-4">
+          <div class="w-1 h-12 bg-client"></div>
+          <div>
+            <p class="slab text-3xl text-clientDeep">Emily Wycpalek &amp; Tamara Wilson</p>
+            <p class="mono text-[10px] uppercase tracking-widest text-muted mt-1">Founders · sisters · San Antonio, Texas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="blue-rule"></div>
+
+<!-- ════════ Coverage atlas ════════ -->
+<section id="services" class="py-24 bg-paper">
+  <div class="container-narrow">
+    <div class="grid md:grid-cols-12 gap-10 items-end mb-16">
+      <div class="md:col-span-7">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-12 h-px bg-client"></span>
+          <p class="gu-eyebrow">Coverage atlas</p>
+        </div>
+        <h2 class="slab text-5xl md:text-6xl leading-[1.05] tracking-tight">Need it? <span class="text-clientDeep">We insure it.</span></h2>
+      </div>
+      <div class="md:col-span-5">
+        <p class="text-[15px] text-muted leading-relaxed"><span class="gu-num">17</span> coverages, sorted by what they protect. Find your part of life.</p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-1 bg-client/20">
+      <div class="p-8 bg-navyDeep text-cream hover:bg-navy transition relative">
+        <span class="absolute top-4 right-4 px-2.5 py-1 rounded-sm bg-clientLight text-navyDeep text-[10px] font-bold uppercase tracking-widest">Flagship</span>
+        <div class="mono text-[10px] uppercase tracking-widest text-clientLight"><span class="gu-num">01</span> · Texas weather</div>
+        <h3 class="slab text-2xl mt-3">Ready for Texas skies.</h3>
+        <p class="text-[14px] text-cream/80 mt-3 leading-relaxed"><strong>Flood:</strong> Covers what rising water takes.<br><strong>Wind and hail:</strong> Built for Texas storm season.<br><strong>Tornado:</strong> Ready for the storm you can't predict.<br><strong>Earthquake:</strong> When the ground moves, you don't start over.</p>
+      </div>
+      <div class="p-8 bg-white hover:bg-paper transition">
+        <div class="mono text-[10px] uppercase tracking-widest text-client"><span class="gu-num">02</span> · Your people</div>
+        <h3 class="slab text-2xl mt-3">The ones you love.</h3>
+        <p class="text-[14px] text-muted mt-3 leading-relaxed"><strong>Life:</strong> Your family keeps going, even without you.<br><strong>Health:</strong> Doctor visits and the unexpected, covered.<br><strong>Dental/vision:</strong> Checkups and glasses, without the sticker shock.<br><strong>Pet:</strong> Vet bills shouldn't decide your pet's care.</p>
+      </div>
+      <div class="p-8 bg-white hover:bg-paper transition">
+        <div class="mono text-[10px] uppercase tracking-widest text-client"><span class="gu-num">03</span> · Your money</div>
+        <h3 class="slab text-2xl mt-3">What you've earned.</h3>
+        <p class="text-[14px] text-muted mt-3 leading-relaxed"><strong>Disability income:</strong> A paycheck when you can't work.<br><strong>Long-term care:</strong> Care later, without draining your savings.<br><strong>Umbrella:</strong> Extra liability when a claim outgrows your policy.<br><strong>Identity theft:</strong> Help restoring your name if it's stolen.</p>
+      </div>
+      <div class="p-8 bg-white hover:bg-paper transition">
+        <div class="mono text-[10px] uppercase tracking-widest text-client"><span class="gu-num">04</span> · Your home</div>
+        <h3 class="slab text-2xl mt-3">Where life happens.</h3>
+        <p class="text-[14px] text-muted mt-3 leading-relaxed"><strong>Homeowners/renters:</strong> Your home and everything in it.<br><strong>Jewelry/valuables:</strong> The ring, the watch, the heirloom.<br><strong>Deductible:</strong> Help covering your deductible after a claim.</p>
+      </div>
+      <div class="p-8 bg-white hover:bg-paper transition">
+        <div class="mono text-[10px] uppercase tracking-widest text-client"><span class="gu-num">05</span> · On the move</div>
+        <h3 class="slab text-2xl mt-3">Wherever you're headed.</h3>
+        <p class="text-[14px] text-muted mt-3 leading-relaxed"><strong>Auto:</strong> Your car, your passengers, the road ahead.<br><strong>Travel:</strong> For trips cut short or plans gone sideways.</p>
+      </div>
+      <div class="p-8 bg-white hover:bg-paper transition">
+        <div class="mono text-[10px] uppercase tracking-widest text-client"><span class="gu-num">06</span> · Not sure?</div>
+        <h3 class="slab text-2xl mt-3">Tell us. We'll map it.</h3>
+        <p class="text-[14px] text-muted mt-3 leading-relaxed">One call sorts out what you need.<br><a href="#contact" class="gu-link">Talk to an agent</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ Process · growth rings ════════ -->
+<section id="process" class="py-24 bg-navyDeep text-white relative overflow-hidden">
+  <div class="container-narrow">
+    <div class="grid md:grid-cols-12 gap-10 mb-14">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-12 h-px bg-clientLight"></span>
+          <p class="badge-mono text-clientLight">How it works</p>
+        </div>
+        <h2 class="slab text-5xl md:text-6xl leading-[1.05] tracking-tight">Three steps. <span class="text-clientLight">That's it.</span></h2>
+      </div>
+      <div class="md:col-span-7">
+        <p class="text-[17px] text-white/80 leading-relaxed">One renters policy or a whole household. Same simple path.</p>
+      </div>
+    </div>
+
+    <div class="p-8 md:p-10 bg-white text-ink rounded-sm">
+      <div class="gu-rings">
+        <svg viewBox="0 0 168 168" role="img" aria-label="Three steps: tell us, we compare, you're covered">
+          <circle class="r-now" cx="84" cy="84" r="76" stroke-width="8"></circle>
+          <circle class="r-grain" cx="84" cy="84" r="66" stroke-width="1"></circle>
+          <circle class="r-next" cx="84" cy="84" r="54" stroke-width="3"></circle>
+          <circle class="r-grain" cx="84" cy="84" r="44" stroke-width="1"></circle>
+          <circle class="r-next" cx="84" cy="84" r="32" stroke-width="3"></circle>
+          <circle class="r-core" cx="84" cy="84" r="20"></circle>
+        </svg>
+        <ol>
+          <li><i class="k k--now" aria-hidden="true"></i><b>Tell us.</b><span>Start here. Book a consult with an agent.</span></li>
+          <li><i class="k" aria-hidden="true"></i><b>We compare.</b><span>The best options from our handpicked network.</span></li>
+          <li><i class="k" aria-hidden="true"></i><b>You're covered.</b><span>Personalized, affordable coverage.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="mt-14 p-8 bg-white/5 ring-1 ring-clientLight/30 rounded-sm">
+      <div class="grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-3 text-center md:text-left">
+          <div class="mono text-[10px] uppercase tracking-widest text-clientLight">Our network</div>
+          <div class="slab text-4xl text-white mt-2">Handpicked.</div>
+        </div>
+        <div class="md:col-span-9">
+          <p class="text-[16px] text-white/85 leading-relaxed">Every partner is chosen for transparency and integrity. You see the options. You choose.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="absolute -top-32 -right-32 w-[500px] h-[500px] rounded-full bg-clientLight/10 blur-3xl pointer-events-none"></div>
+</section>
+
+<!-- ════════ Texas weather flagship · peril chips ════════ -->
+<section class="py-24 bg-paper">
+  <div class="container-narrow">
+    <div class="text-center mb-16">
+      <div class="flex items-center justify-center gap-4 mb-4">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="text-client opacity-70"><path d="M12 2L13.5 8L20 8.5L15 13L16.5 19.5L12 16L7.5 19.5L9 13L4 8.5L10.5 8L12 2Z"/></svg>
+        <p class="gu-eyebrow">Texas weather</p>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="text-client opacity-70"><path d="M12 2L13.5 8L20 8.5L15 13L16.5 19.5L12 16L7.5 19.5L9 13L4 8.5L10.5 8L12 2Z"/></svg>
+      </div>
+      <h2 class="slab text-5xl md:text-6xl leading-[1.05] tracking-tight max-w-4xl mx-auto">Know your gaps. <span class="text-clientDeep">Close them.</span></h2>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-px bg-client/20 mb-14">
+      <div class="p-8 bg-white text-center">
+        <div class="gu-num text-6xl text-ink">17</div>
+        <div class="mono text-[10px] uppercase tracking-widest text-muted mt-3">Personal coverages</div>
+      </div>
+      <div class="p-8 bg-white text-center">
+        <div class="gu-num text-6xl text-ink">4</div>
+        <div class="mono text-[10px] uppercase tracking-widest text-muted mt-3">Built for Texas weather</div>
+      </div>
+      <div class="p-8 bg-white text-center">
+        <div class="gu-num text-6xl text-ink">3</div>
+        <div class="mono text-[10px] uppercase tracking-widest text-muted mt-3">Steps to covered</div>
+      </div>
+      <div class="p-8 bg-white text-center">
+        <div class="gu-num text-6xl text-ink">2</div>
+        <div class="mono text-[10px] uppercase tracking-widest text-muted mt-3">Founding sisters</div>
+      </div>
+    </div>
+
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="flex flex-wrap justify-center gap-3">
+        <span class="gu-peril"><span class="gu-peril__name">Flood</span><span class="gu-peril__measure">Zone AE</span><span class="gu-status gu-status--gap"><i class="gu-glyph" aria-hidden="true"></i>Usually excluded</span></span>
+        <span class="gu-peril"><span class="gu-peril__name">Hail</span><span class="gu-peril__measure">1.75 in</span><span class="gu-status gu-status--review"><i class="gu-glyph gu-glyph--review" aria-hidden="true"></i>Check deductible</span></span>
+        <span class="gu-peril"><span class="gu-peril__name">Wind</span><span class="gu-peril__measure">70 mph</span><span class="gu-status gu-status--review"><i class="gu-glyph gu-glyph--review" aria-hidden="true"></i>Check deductible</span></span>
+        <span class="gu-peril"><span class="gu-peril__name">Tornado</span><span class="gu-peril__measure">EF2</span><span class="gu-status gu-status--review"><i class="gu-glyph gu-glyph--review" aria-hidden="true"></i>Review</span></span>
+        <span class="gu-peril"><span class="gu-peril__name">Earthquake</span><span class="gu-peril__measure">Add-on</span><span class="gu-status gu-status--gap"><i class="gu-glyph" aria-hidden="true"></i>Usually excluded</span></span>
+      </div>
+      <p class="mt-4"><span class="gu-example">Example measures for a San Antonio home. Standard homeowners policies usually exclude flood and earthquake.</span></p>
+      <div class="mt-8 flex items-center justify-center gap-3 flex-wrap">
+        <a href="https://www.groundupinsure.com/booking" class="gu-btn gu-btn--secondary">Check my gaps</a>
+        <a class="gu-btn gu-btn--phone" href="tel:+18308309885"><span class="gu-dot" aria-hidden="true">&#9742;</span><span class="gu-num">(830) 830-9885</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="blue-rule"></div>
+
+<!-- ════════ Four lines of business ════════ -->
+<section id="industries" class="py-24 bg-white">
+  <div class="container-narrow">
+    <div class="grid md:grid-cols-12 gap-10 mb-14">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-12 h-px bg-client"></span>
+          <p class="gu-eyebrow">Beyond personal</p>
+        </div>
+        <h2 class="slab text-5xl md:text-6xl leading-[1.05] tracking-tight">Four lines. <span class="text-clientDeep">One team.</span></h2>
+      </div>
+      <div class="md:col-span-7">
+        <p class="text-[17px] text-muted leading-relaxed">Your family, your business, your future. Same agents, same standards.</p>
+      </div>
+    </div>
+
+    <div class="gu-lines">
+      <a class="gu-line" href="#services">
+        <span class="gu-line__layers" aria-hidden="true"><i style="background:var(--sage)"></i><i style="background:var(--soil-clay)"></i><i style="background:var(--soil-bedrock)"></i></span>
+        <h3>Personal</h3>
+        <p>Home, auto, flood, life and <span class="gu-num">13</span> more ways to protect your family.</p>
+        <span class="gu-link">See personal coverage</span>
+      </a>
+      <a class="gu-line" href="#contact">
+        <span class="gu-line__layers" aria-hidden="true"><i style="background:var(--sage)"></i><i style="background:var(--soil-topsoil)"></i><i style="background:var(--soil-bedrock)"></i></span>
+        <h3>Commercial</h3>
+        <p>Property and general liability for businesses big and small.</p>
+        <span class="gu-link">See commercial coverage</span>
+      </a>
+      <a class="gu-line" href="#contact">
+        <span class="gu-line__layers" aria-hidden="true"><i style="background:var(--sage)"></i><i style="background:var(--soil-loam)"></i><i style="background:var(--soil-bedrock)"></i></span>
+        <h3>Financial</h3>
+        <p>Life insurance, annuities and disability income for the long run.</p>
+        <span class="gu-link">See financial coverage</span>
+      </a>
+      <a class="gu-line" href="#contact">
+        <span class="gu-line__layers" aria-hidden="true"><i style="background:var(--sage)"></i><i style="background:var(--soil-stone)"></i><i style="background:var(--soil-bedrock)"></i></span>
+        <h3>Specialty</h3>
+        <p>Weddings, sports, entertainment, political risk and cyber liability.</p>
+        <span class="gu-link">See specialty coverage</span>
+      </a>
+    </div>
+
+    <div class="mt-14 p-10 rounded-sm ring-1 ring-client/30 max-w-3xl mx-auto text-center" style="background:var(--caliche)">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" class="text-client mx-auto mb-4 opacity-70"><path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z"/></svg>
+      <p class="slab text-[22px] leading-[1.6] text-ink">"She's not about pushing policies — she truly looks out for the businesses she works with."</p>
+      <p class="mono text-[10px] uppercase tracking-widest text-muted mt-5">Purple Elephant Group</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ What sets us apart ════════ -->
+<section class="py-24 bg-paper">
+  <div class="container-narrow">
+    <div class="grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-4">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-12 h-px bg-client"></span>
+          <p class="gu-eyebrow">Why Ground Up</p>
+        </div>
+        <h2 class="slab text-5xl leading-[1.05] tracking-tight">Your family, <span class="text-clientDeep">covered by ours.</span></h2>
+      </div>
+      <div class="lg:col-span-8 space-y-1 bg-client/15">
+        <div class="p-7 bg-white">
+          <div class="flex items-baseline gap-5">
+            <span class="gu-num text-5xl text-client leading-none">01</span>
+            <div>
+              <h3 class="slab text-2xl">Options, not a pitch.</h3>
+              <p class="text-[15px] text-muted mt-2 leading-relaxed">We're independent. We compare companies so you don't have to.</p>
+            </div>
+          </div>
+        </div>
+        <div class="p-7 bg-white">
+          <div class="flex items-baseline gap-5">
+            <span class="gu-num text-5xl text-client leading-none">02</span>
+            <div>
+              <h3 class="slab text-2xl">Woman-owned. Family-led.</h3>
+              <p class="text-[15px] text-muted mt-2 leading-relaxed">Two sisters. Family driven, client focused.</p>
+            </div>
+          </div>
+        </div>
+        <div class="p-7 bg-white">
+          <div class="flex items-baseline gap-5">
+            <span class="gu-num text-5xl text-client leading-none">03</span>
+            <div>
+              <h3 class="slab text-2xl">Human advice. Modern tools.</h3>
+              <p class="text-[15px] text-muted mt-2 leading-relaxed">A trusted advisor, backed by smart technology.</p>
+            </div>
+          </div>
+        </div>
+        <div class="p-7 bg-white">
+          <div class="flex items-baseline gap-5">
+            <span class="gu-num text-5xl text-client leading-none">04</span>
+            <div>
+              <h3 class="slab text-2xl">Quote. Book. Manage.</h3>
+              <p class="text-[15px] text-muted mt-2 leading-relaxed">Online quotes, online booking and a client portal. All from one page.</p>
+            </div>
+          </div>
+        </div>
+        <div class="p-7 bg-white">
+          <div class="flex items-baseline gap-5">
+            <span class="gu-num text-5xl text-client leading-none">05</span>
+            <div>
+              <h3 class="slab text-2xl">Proudly rooted in Texas.</h3>
+              <p class="text-[15px] text-muted mt-2 leading-relaxed">Same weather, same roads. Flood, hail and tornado come first here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="blue-rule"></div>
+
+<!-- ════════ Ways to start · request a quote ════════ -->
+<section id="plans" class="py-24 bg-white">
+  <div class="container-narrow">
+    <div class="text-center mb-14">
+      <div class="flex items-center justify-center gap-4 mb-4">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="text-client opacity-70"><path d="M12 2L13.5 8L20 8.5L15 13L16.5 19.5L12 16L7.5 19.5L9 13L4 8.5L10.5 8L12 2Z"/></svg>
+        <p class="gu-eyebrow">Get a quote</p>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="text-client opacity-70"><path d="M12 2L13.5 8L20 8.5L15 13L16.5 19.5L12 16L7.5 19.5L9 13L4 8.5L10.5 8L12 2Z"/></svg>
+      </div>
+      <h2 class="slab text-5xl md:text-6xl leading-[1.05] tracking-tight max-w-4xl mx-auto">Your life. <span class="text-clientDeep">Your quote.</span></h2>
+      <p class="mt-5 text-[17px] text-muted max-w-2xl mx-auto leading-relaxed">No two households match, so no price list. Pick how you'd like to start.</p>
+    </div>
+
+    <!-- Old way vs Ground Up way -->
+    <div class="max-w-4xl mx-auto mb-14 grid md:grid-cols-12 gap-px bg-client/20 ring-1 ring-client/30">
+      <div class="md:col-span-6 p-8 bg-paper">
+        <div class="mono text-[10px] uppercase tracking-widest text-muted font-semibold mb-2">The old way</div>
+        <div class="slab text-3xl text-muted line-through decoration-2 decoration-ink/40">One company, one policy</div>
+        <p class="text-[14px] text-muted mt-3 leading-relaxed">Shopping company by company. Fine print on your own.</p>
+      </div>
+      <div class="md:col-span-6 p-8 bg-navyDeep text-white relative">
+        <div class="absolute top-4 right-4">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" class="text-clientLight"><path d="M12 2L13.5 8L20 8.5L15 13L16.5 19.5L12 16L7.5 19.5L9 13L4 8.5L10.5 8L12 2Z"/></svg>
+        </div>
+        <div class="mono text-[10px] uppercase tracking-widest text-clientLight font-semibold mb-2">The Ground Up way</div>
+        <div class="slab text-3xl text-white">Handpicked<span class="text-clientLight"> options</span>, one agent</div>
+        <p class="text-[14px] text-white/80 mt-3 leading-relaxed">We compare our network. You choose.</p>
+      </div>
+    </div>
+
+    <!-- Three ways to start -->
+    <div class="grid md:grid-cols-3 gap-1 bg-client/20">
+      <div class="p-8 bg-white relative">
+        <div class="mono text-[10px] uppercase tracking-widest text-client">Option <span class="gu-num">01</span></div>
+        <h3 class="slab text-3xl mt-3">Quote online</h3>
+        <p class="text-[13px] text-muted mt-1">On your own time</p>
+        <div class="mt-6 flex items-baseline gap-2">
+          <span class="slab text-6xl text-ink">Quote</span>
+          <span class="text-[14px] text-muted">/online</span>
+        </div>
+        <p class="mono text-[10px] uppercase tracking-widest text-muted mt-2">Through our Canopy quote portal</p>
+        <ul class="mt-6 space-y-2.5 text-[14px] text-ink/80">
+          <li class="flex gap-3"><span class="text-client">●</span>Start in a few clicks</li>
+          <li class="flex gap-3"><span class="text-client">●</span>Options from our network</li>
+          <li class="flex gap-3"><span class="text-client">●</span>A real agent behind it</li>
+          <li class="flex gap-3"><span class="text-client">●</span>Questions? Call us</li>
+          <li class="flex gap-3"><span class="text-client">●</span><span class="gu-num">(830) 830-9885</span></li>
+        </ul>
+        <a href="https://app.usecanopy.com/c/ground-up-insurance?id=EW3vOI" class="mt-7 gu-btn gu-btn--primary w-full justify-center">Get a quote</a>
+      </div>
+      <div class="p-8 bg-navyDeep text-white relative">
+        <span class="absolute -top-3 right-6 px-3 py-1 rounded-sm bg-clientLight text-navyDeep text-[11px] font-bold uppercase tracking-widest">Most personal</span>
+        <div class="mono text-[10px] uppercase tracking-widest text-clientLight">Option <span class="gu-num">02</span></div>
+        <h3 class="slab text-3xl mt-3">Talk to an agent</h3>
+        <p class="text-[13px] text-white/70 mt-1">Step one: tell us</p>
+        <div class="mt-6 flex items-baseline gap-2">
+          <span class="slab text-6xl text-white">Book</span>
+          <span class="text-[14px] text-white/70">/a consult</span>
+        </div>
+        <p class="mono text-[10px] uppercase tracking-widest text-clientLight mt-2">Online booking, or call us</p>
+        <ul class="mt-6 space-y-2.5 text-[14px] text-white/85">
+          <li class="flex gap-3"><span class="text-clientLight">●</span>Tell us what you're protecting</li>
+          <li class="flex gap-3"><span class="text-clientLight">●</span>We compare the options</li>
+          <li class="flex gap-3"><span class="text-clientLight">●</span>You choose what fits</li>
+          <li class="flex gap-3"><span class="text-clientLight">●</span>Personalized, affordable coverage</li>
+          <li class="flex gap-3"><span class="text-clientLight">●</span>Woman-owned, family-led team</li>
+        </ul>
+        <a href="https://www.groundupinsure.com/booking" class="mt-7 block w-full px-5 py-3.5 rounded-sm bg-clientLight text-navyDeep text-center text-[15px] font-bold hover:bg-white transition">Book a consult</a>
+      </div>
+      <div class="p-8 bg-white relative">
+        <div class="mono text-[10px] uppercase tracking-widest text-client">Option <span class="gu-num">03</span></div>
+        <h3 class="slab text-3xl mt-3">Already a client</h3>
+        <p class="text-[13px] text-muted mt-1">Your coverage, in reach</p>
+        <div class="mt-6 flex items-baseline gap-2">
+          <span class="slab text-6xl text-ink">Portal</span>
+          <span class="text-[14px] text-muted">/Glovebox</span>
+        </div>
+        <p class="mono text-[10px] uppercase tracking-widest text-muted mt-2">For current Ground Up clients</p>
+        <ul class="mt-6 space-y-2.5 text-[14px] text-ink/80">
+          <li class="flex gap-3"><span class="text-client">●</span>Sign in to your client portal</li>
+          <li class="flex gap-3"><span class="text-client">●</span>Your policies, in one place</li>
+          <li class="flex gap-3"><span class="text-client">●</span>Life changed? Add coverage</li>
+          <li class="flex gap-3"><span class="text-client">●</span>Review with your agent</li>
+          <li class="flex gap-3"><span class="text-client">●</span>Direct line: <span class="gu-num">(830) 830-9885</span></li>
+        </ul>
+        <a href="https://my.gloveboxapp.com/auth/welcome/4064" class="mt-7 gu-btn gu-btn--secondary w-full justify-center">Open portal</a>
+      </div>
+    </div>
+
+    <div class="mt-14 max-w-3xl mx-auto p-8 bg-paper ring-1 ring-client/30 rounded-sm">
+      <div class="grid md:grid-cols-12 gap-6 items-center">
+        <div class="md:col-span-3 text-center md:text-left">
+          <div class="mono text-[10px] uppercase tracking-widest text-client">Why independent</div>
+          <div class="slab text-3xl text-ink mt-2">Options.</div>
+        </div>
+        <div class="md:col-span-9">
+          <p class="text-[15px] text-ink/80 leading-relaxed"><span class="font-bold text-ink">For you:</span> more than one company's menu. <span class="font-bold text-ink">For us:</span> partners handpicked for integrity. <span class="font-bold text-ink">For the work:</span> coverage built layer by layer.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center mt-10 text-[14px] text-muted">Every quote depends on you. Prefer to talk? Call <span class="gu-num">(830) 830-9885</span>.</p>
+  </div>
+</section>
+
+<div class="blue-rule"></div>
+
+<!-- ════════ Our story · values ════════ -->
+<section id="timeline" class="py-24 bg-navyDeep text-white">
+  <div class="container-narrow">
+    <div class="mb-14">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="w-12 h-px bg-clientLight"></span>
+        <p class="badge-mono text-clientLight">Our story</p>
+      </div>
+      <h2 class="slab text-5xl md:text-6xl leading-[1.05] tracking-tight max-w-3xl">Family driven. <span class="text-clientLight">Client focused.</span></h2>
+    </div>
+
+    <div class="relative">
+      <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-clientLight/40"></div>
+      <div class="space-y-12">
+        <div class="grid md:grid-cols-2 gap-8 items-start">
+          <div class="md:text-right md:pr-12">
+            <div class="slab text-5xl text-clientLight">Roots</div>
+            <p class="mono text-[10px] uppercase tracking-widest text-white/55 mt-2">Founding</p>
+          </div>
+          <div class="md:pl-12 relative">
+            <div class="absolute -left-[1.4rem] md:-left-2 top-2 w-3 h-3 rounded-full bg-clientLight ring-4 ring-navyDeep"></div>
+            <h3 class="slab text-2xl">Two sisters. One agency.</h3>
+            <p class="text-[14px] text-white/75 mt-3 leading-relaxed">Emily Wycpalek and Tamara Wilson. Woman-owned, female-led, family-focused.</p>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 items-start">
+          <div class="md:text-right md:pr-12">
+            <div class="slab text-5xl text-clientLight">Integrity</div>
+            <p class="mono text-[10px] uppercase tracking-widest text-white/55 mt-2">Value <span class="gu-num">01</span></p>
+          </div>
+          <div class="md:pl-12 relative">
+            <div class="absolute -left-[1.4rem] md:-left-2 top-2 w-3 h-3 rounded-full bg-clientLight ring-4 ring-navyDeep"></div>
+            <h3 class="slab text-2xl">Partners we'd trust ourselves.</h3>
+            <p class="text-[14px] text-white/75 mt-3 leading-relaxed">Every company we work with is handpicked for transparency.</p>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 items-start">
+          <div class="md:text-right md:pr-12">
+            <div class="slab text-5xl text-clientLight">Innovation</div>
+            <p class="mono text-[10px] uppercase tracking-widest text-white/55 mt-2">Value <span class="gu-num">02</span></p>
+          </div>
+          <div class="md:pl-12 relative">
+            <div class="absolute -left-[1.4rem] md:-left-2 top-2 w-3 h-3 rounded-full bg-clientLight ring-4 ring-navyDeep"></div>
+            <h3 class="slab text-2xl">Insurance, reimagined for you.</h3>
+            <p class="text-[14px] text-white/75 mt-3 leading-relaxed">Breaking the mold. Building the future.</p>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 items-start">
+          <div class="md:text-right md:pr-12">
+            <div class="slab text-5xl text-clientLight">Empathy</div>
+            <p class="mono text-[10px] uppercase tracking-widest text-white/55 mt-2">Value <span class="gu-num">03</span></p>
+          </div>
+          <div class="md:pl-12 relative">
+            <div class="absolute -left-[1.4rem] md:-left-2 top-2 w-3 h-3 rounded-full bg-clientLight ring-4 ring-navyDeep"></div>
+            <h3 class="slab text-2xl">An advisor, not a sales pitch.</h3>
+            <p class="text-[14px] text-white/75 mt-3 leading-relaxed">Human expertise plus smart technology. A trusted advisor for every client.</p>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 items-start">
+          <div class="md:text-right md:pr-12">
+            <div class="slab text-5xl text-clientLight">Today</div>
+            <p class="mono text-[10px] uppercase tracking-widest text-white/55 mt-2">San Antonio, Texas</p>
+          </div>
+          <div class="md:pl-12 relative">
+            <div class="absolute -left-[1.4rem] md:-left-2 top-2 w-3 h-3 rounded-full bg-clientLight ring-4 ring-navyDeep"></div>
+            <h3 class="slab text-2xl">Proudly rooted in Texas.</h3>
+            <p class="text-[14px] text-white/75 mt-3 leading-relaxed">Four lines of business. <span class="gu-num">17</span> personal coverages. One family.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ FAQ ════════ -->
+<section class="py-24 bg-white">
+  <div class="container-narrow">
+    <div class="grid md:grid-cols-12 gap-10 mb-14">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-12 h-px bg-client"></span>
+          <p class="gu-eyebrow">Good questions</p>
+        </div>
+        <h2 class="slab text-5xl leading-[1.05] tracking-tight">Straight answers. <span class="text-clientDeep">No fine print.</span></h2>
+      </div>
+      <div class="md:col-span-7">
+        <p class="text-[17px] text-muted leading-relaxed">Seven real questions, answered first. Still unsure? Call us.</p>
+      </div>
+    </div>
+
+    <div class="gu-faq">
+      <details open>
+        <summary><span class="gu-num">01</span>How much life insurance do I need?</summary>
+        <p class="gu-faq__a">Enough to replace your income for as long as your family would need it, plus debts like your mortgage. We'll work out your number together.</p>
+      </details>
+      <details>
+        <summary><span class="gu-num">02</span>What does auto insurance cover, and how much do I need?</summary>
+        <p class="gu-faq__a">Liability, damage to your car and injuries, depending on your policy. Texas sets a legal minimum; we'll help you decide if you need more.</p>
+      </details>
+      <details>
+        <summary><span class="gu-num">03</span>Does homeowners insurance cover flood or earthquake damage?</summary>
+        <p class="gu-faq__a">Usually not. Add-on flood and earthquake coverage is available, and we'll help you add it.</p>
+      </details>
+      <details>
+        <summary><span class="gu-num">04</span>Do I need renters insurance, and what does it cover?</summary>
+        <p class="gu-faq__a">Usually, yes. It covers your belongings and your liability, which your landlord's policy doesn't.</p>
+      </details>
+      <details>
+        <summary><span class="gu-num">05</span>What is liability insurance, and why do I need it?</summary>
+        <p class="gu-faq__a">It pays when you're responsible for someone else's injury or property damage. It keeps that cost off your shoulders.</p>
+      </details>
+      <details>
+        <summary><span class="gu-num">06</span>Does disability insurance cover lost income?</summary>
+        <p class="gu-faq__a">Yes, a portion of it. Disability income insurance replaces part of your paycheck when you can't work.</p>
+      </details>
+      <details>
+        <summary><span class="gu-num">07</span>How does my medical history affect my health or life insurance premium?</summary>
+        <p class="gu-faq__a">It can, especially for life insurance. We compare options across our network to find your best fit.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ Contact ════════ -->
+<section id="contact" class="py-24 bg-navyDeep text-white">
+  <div class="container-narrow">
+    <div class="grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-5">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-12 h-px bg-clientLight"></span>
+          <p class="badge-mono text-clientLight">Get a quote</p>
+        </div>
+        <h2 class="slab text-5xl md:text-6xl leading-[1.05] tracking-tight">Let's build <span class="text-clientLight">your</span> coverage.</h2>
+        <p class="mt-6 text-[17px] text-white/80 leading-relaxed">Tell us what you're protecting. We'll bring the options.</p>
+        <div class="mt-10 space-y-6">
+          <div>
+            <p class="mono text-[10px] uppercase tracking-widest text-clientLight mb-2">Rooted in Texas</p>
+            <p class="slab text-xl">Ground Up Insurance</p>
+            <p class="text-[14px] text-white/75 mt-1">San Antonio, Texas<br>Woman-owned · family-led</p>
+          </div>
+          <div class="grid grid-cols-2 gap-6">
+            <div>
+              <p class="mono text-[10px] uppercase tracking-widest text-clientLight mb-1">Call us</p>
+              <a class="gu-btn gu-btn--phone" href="tel:+18308309885"><span class="gu-dot" aria-hidden="true">&#9742;</span><span class="gu-num">(830) 830-9885</span></a>
+            </div>
+            <div>
+              <p class="mono text-[10px] uppercase tracking-widest text-clientLight mb-1">Email</p>
+              <a href="mailto:info@groundupinsure.com" class="slab text-lg hover:text-clientLight transition">info@groundupinsure.com</a>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-6">
+            <div>
+              <p class="mono text-[10px] uppercase tracking-widest text-clientLight mb-1">Quote online</p>
+              <p class="text-[13px] text-white/75">Canopy quote portal<br><a href="https://app.usecanopy.com/c/ground-up-insurance?id=EW3vOI" class="underline underline-offset-2 hover:text-clientLight">Start a quote</a></p>
+            </div>
+            <div>
+              <p class="mono text-[10px] uppercase tracking-widest text-clientLight mb-1">Client portal</p>
+              <p class="text-[13px] text-white/75">Glovebox<br><a href="https://my.gloveboxapp.com/auth/welcome/4064" class="underline underline-offset-2 hover:text-clientLight">Sign in</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-7">
+        <form class="p-10 bg-white text-ink rounded-sm ring-2 ring-clientLight/40">
+          <p class="gu-eyebrow mb-3">Request a quote</p>
+          <h3 class="slab text-3xl">What should we protect?</h3>
+          <div class="mt-8 grid md:grid-cols-2 gap-4">
+            <input type="text" placeholder="First name" class="px-5 py-4 rounded-sm ring-1 ring-line bg-paper text-[14px]" />
+            <input type="text" placeholder="Last name" class="px-5 py-4 rounded-sm ring-1 ring-line bg-paper text-[14px]" />
+          </div>
+          <input type="email" placeholder="Email" class="mt-4 w-full px-5 py-4 rounded-sm ring-1 ring-line bg-paper text-[14px]" />
+          <input type="tel" placeholder="Phone (optional)" class="mt-4 w-full px-5 py-4 rounded-sm ring-1 ring-line bg-paper text-[14px]" />
+          <select class="mt-4 w-full px-5 py-4 rounded-sm ring-1 ring-line bg-paper text-[14px] text-muted">
+            <option>What would you like covered?</option>
+            <option>Your people: life, health, dental/vision, pet</option>
+            <option>Your money: disability, long-term care, umbrella, identity theft</option>
+            <option>Your home: homeowners/renters, valuables, deductible</option>
+            <option>Texas weather: flood, wind and hail, tornado, earthquake</option>
+            <option>On the move: auto, travel</option>
+            <option>Not sure yet</option>
+          </select>
+          <select class="mt-4 w-full px-5 py-4 rounded-sm ring-1 ring-line bg-paper text-[14px] text-muted">
+            <option>Line of business</option>
+            <option>Personal</option>
+            <option>Commercial</option>
+            <option>Financial</option>
+            <option>Specialty</option>
+            <option>Not sure</option>
+          </select>
+          <textarea rows="4" placeholder="Tell us a little about your household" class="mt-4 w-full px-5 py-4 rounded-sm ring-1 ring-line bg-paper text-[14px]"></textarea>
+          <button type="submit" class="mt-6 gu-btn gu-btn--primary w-full justify-center">Get a quote</button>
+          <p class="mt-3 text-[11px] text-muted text-center">Rather talk? Call us at <span class="gu-num">(830) 830-9885</span>.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-navyDeep text-white/70 border-t-2 border-clientLight/30">
+  <div class="container-narrow py-14 grid md:grid-cols-12 gap-8">
+    <div class="md:col-span-5">
+      <div class="mb-4">
+        <div class="slab text-xl text-white">Ground Up <span class="text-clientLight">Insurance</span></div>
+        <div class="mono text-[10px] uppercase tracking-widest text-clientLight mt-1">Woman-owned · family-led · Texas</div>
+      </div>
+      <p class="text-[13px] leading-relaxed max-w-md">An independent agency founded by sisters Emily Wycpalek and Tamara Wilson. Personal, commercial, financial and specialty coverage.</p>
+    </div>
+    <div class="md:col-span-3">
+      <p class="mono text-[10px] uppercase tracking-widest text-clientLight mb-3">Contact</p>
+      <p class="text-[13px] leading-relaxed">San Antonio, Texas<br>Proudly rooted in Texas</p>
+      <p class="mt-3 text-[13px]"><a href="tel:+18308309885" class="gu-num hover:text-white">(830) 830-9885</a><br><a href="mailto:info@groundupinsure.com" class="hover:text-white">info@groundupinsure.com</a></p>
+    </div>
+    <div class="md:col-span-2">
+      <p class="mono text-[10px] uppercase tracking-widest text-clientLight mb-3">Personal</p>
+      <ul class="space-y-2 text-[13px]">
+        <li><a href="#services" class="hover:text-white">Coverage atlas</a></li>
+        <li><a href="#process" class="hover:text-white">How it works</a></li>
+        <li><a href="#industries" class="hover:text-white">Beyond personal</a></li>
+        <li><a href="#letter" class="hover:text-white">About the founders</a></li>
+      </ul>
+    </div>
+    <div class="md:col-span-2">
+      <p class="mono text-[10px] uppercase tracking-widest text-clientLight mb-3">Client tools</p>
+      <p class="text-[13px] leading-relaxed"><a href="https://app.usecanopy.com/c/ground-up-insurance?id=EW3vOI" class="hover:text-white">Get a quote</a><br><a href="https://www.groundupinsure.com/booking" class="hover:text-white">Book a consult</a><br><a href="https://my.gloveboxapp.com/auth/welcome/4064" class="hover:text-white">Client portal</a><br><a href="tel:+18308309885" class="hover:text-white">Call us</a></p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-narrow py-5 text-[12px] text-white/45 flex justify-between flex-wrap gap-3">
+      <span>© 2026 Ground Up <span class="text-client">Insurance</span>. All rights reserved.</span>
+      <span class="mono uppercase tracking-widest text-clientLight/60">Concept C · Premium · Forest edition · Built by Boostworks</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Horizon divider (sage, topsoil, clay, stone) between the page's major bands.
+  document.querySelectorAll('body > section + section').forEach(function(s, i){
+    if (i % 3 !== 1) return;
+    var r = document.createElement('div'); r.className = 'gu-horizon-rule'; r.setAttribute('aria-hidden','true');
+    ['--sage','--soil-topsoil','--soil-clay','--soil-stone'].forEach(function(v){ var b=document.createElement('i'); b.style.background='var('+v+')'; r.appendChild(b); });
+    s.parentNode.insertBefore(r, s);
+  });
+  document.querySelectorAll('.gu-rings svg circle.r-done, .gu-rings svg circle.r-now').forEach(function(c){
+    c.style.setProperty('--len', (2 * Math.PI * c.r.baseVal.value).toFixed(1));
+  });
+  if (reduce || !('IntersectionObserver' in window)) return;
+  var targets = document.querySelectorAll('main h2, body > section h2, body > section .gu-line, body > section .gu-peril, body > section .gu-faq, body > section .gu-rings, body > section blockquote');
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -30% 0px' });
+  targets.forEach(function(el, i){ if (!el.classList.contains('gu-rings')) el.classList.add('gu-settle'); io.observe(el); });
+})();
+</script>
+<script id="gu-kit">
+/* Ground Up sections kit: turns the design-system components into live, animated sections.
+   Runs after the page's settle script. Everything works without motion. */
+(function () {
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function whenSeen(el, cb, margin) {
+    if (!('IntersectionObserver' in window)) { cb(); return; }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { io.disconnect(); cb(); } });
+    }, { rootMargin: margin || '0px 0px -25% 0px' });
+    io.observe(el);
+  }
+  function keyActivate(el, fn) {
+    el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button');
+    el.addEventListener('click', fn);
+    el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } });
+  }
+  var LEGEND = '<li><i class="gu-glyph gu-glyph--covered" style="color:var(--covered)" aria-hidden="true"></i>Covered</li>' +
+    '<li><i class="gu-glyph" style="color:var(--gap)" aria-hidden="true"></i>Often not in a standard policy</li>' +
+    '<li><i class="gu-glyph gu-glyph--review" style="color:var(--review)" aria-hidden="true"></i>Ask us, it depends on your policy</li>';
+
+  /* 1. Coverage ground: layers drop in, then tour themselves; tap one to read it. */
+  document.querySelectorAll('.gu-strata').forEach(function (st) {
+    var layers = [].slice.call(st.querySelectorAll('.gu-strata__layer'));
+    if (!layers.length) return;
+    var wrap = document.createElement('div'); wrap.className = 'gu-ground';
+    st.parentNode.insertBefore(wrap, st);
+    var hint = document.createElement('p'); hint.className = 'gu-ground__hint';
+    hint.innerHTML = '<span class="gu-ground__pulse" aria-hidden="true"></span>Coverage stacks like layers of ground. Tap a layer to see what it protects.';
+    var cap = document.createElement('div'); cap.className = 'gu-ground__caption'; cap.setAttribute('aria-live', 'polite');
+    wrap.appendChild(hint); wrap.appendChild(st); wrap.appendChild(cap);
+    if (st.querySelector('.gu-status')) {
+      var lg = document.createElement('ul'); lg.className = 'gu-ground__legend'; lg.innerHTML = LEGEND; wrap.appendChild(lg);
+    }
+    st.classList.add('gu-strata--live');
+    var timer = null;
+    function nameOf(l) {
+      var n = l.querySelector('.gu-strata__name'); if (!n) return '';
+      for (var i = 0; i < n.childNodes.length; i++) { var t = n.childNodes[i]; if (t.nodeType === 3 && t.textContent.trim()) return t.textContent.trim(); }
+      return n.textContent.trim();
+    }
+    function show(i) {
+      st.classList.add('has-active');
+      layers.forEach(function (l, j) { l.classList.toggle('is-active', j === i); l.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+      var l = layers[i], gap = l.classList.contains('gu-strata__layer--gap');
+      var meta = (l.querySelector('.gu-strata__meta') || { textContent: '' }).textContent.trim();
+      cap.className = 'gu-ground__caption' + (gap ? ' is-gap' : '');
+      cap.innerHTML = '<span class="gu-ground__depth">' + (gap ? 'The gap' : 'Layer ' + (layers.length - i) + ' of ' + layers.length) + '</span>' +
+        '<strong>' + esc(nameOf(l)) + '</strong><span>' + esc(meta) + '</span>' +
+        (gap ? '<a class="gu-ground__fix" href="#contact">Let’s fill this gap</a>' : '');
+    }
+    function stop() { if (timer) { clearTimeout(timer); timer = null; } }
+    layers.forEach(function (l, i) { keyActivate(l, function () { stop(); show(i); }); });
+    // the tour ends on the gap when there is one, otherwise on the top layer
+    var endAt = layers.findIndex(function (l) { return l.classList.contains('gu-strata__layer--gap'); });
+    if (endAt < 0) endAt = 0;
+    if (reduce) { show(endAt); return; }
+    st.classList.add('is-waiting');
+    whenSeen(wrap, function () {
+      layers.forEach(function (l, i) { l.style.transitionDelay = ((layers.length - 1 - i) * 90) + 'ms'; });
+      requestAnimationFrame(function () { st.classList.remove('is-waiting'); });
+      setTimeout(function () { layers.forEach(function (l) { l.style.transitionDelay = ''; }); }, layers.length * 90 + 450);
+      var order = []; for (var k = layers.length - 1; k >= 0; k--) order.push(k);
+      order = order.filter(function (k) { return k !== endAt; }); order.push(endAt);
+      var step = 0;
+      (function next() {
+        show(order[step]); step++;
+        if (step < order.length) { timer = setTimeout(next, 1700); return; }
+        // tour done: bring every layer back to full color, keep the last explanation
+        timer = setTimeout(function () { st.classList.remove('has-active'); layers.forEach(function (l) { l.classList.remove('is-active'); }); }, 2200);
+      })();
+    });
+  });
+
+  /* 2. Texas weather: chips become tiles with a small, calm illustration each. */
+  var ICONS = {
+    hail: '<path class="c" d="M12 22a7 7 0 0 1 1-14 9 9 0 0 1 17 2 6 6 0 0 1 4 12z"/><circle class="d" cx="16" cy="28" r="2"/><circle class="d" cx="24" cy="31" r="2"/><circle class="d" cx="32" cy="28" r="2"/>',
+    wind: '<path class="s" d="M6 18h24a5 5 0 1 0-5-5"/><path class="s" d="M6 26h32a5 5 0 1 1-5 5"/><path class="s" d="M6 34h16"/>',
+    flood: '<path class="s" d="M12 24 24 13l12 11v10H12z"/><path class="w" d="M4 36c4-3 8-3 12 0s8 3 12 0 8-3 12 0 4 3 6 1"/><path class="w" d="M4 42c4-3 8-3 12 0s8 3 12 0 8-3 12 0"/>',
+    tornado: '<g><path class="s" d="M8 10h32"/><path class="s" d="M12 17h24"/><path class="s" d="M16 24h16"/><path class="s" d="M20 31h9"/><path class="s" d="M23 38h4"/></g>',
+    quake: '<path class="s" d="M4 30h8l4-10 5 18 5-24 5 20 4-8h9"/>',
+    freeze: '<g><path class="s" d="M24 6v36M8.4 15l31.2 18M8.4 33l31.2-18"/><path class="s" d="M20 9l4 4 4-4M20 39l4-4 4 4"/></g>',
+    other: '<path class="c" d="M12 30a8 8 0 0 1 1-16 10 10 0 0 1 19 2 7 7 0 0 1 4 14z"/>'
+  };
+  function kindOf(name) {
+    var n = name.toLowerCase();
+    if (/hail|granizo/.test(n)) return 'hail';
+    if (/flood|inunda/.test(n)) return 'flood';
+    if (/tornado/.test(n)) return 'tornado';
+    if (/quake|terremoto|sismo/.test(n)) return 'quake';
+    if (/freeze|frost|helada/.test(n)) return 'freeze';
+    if (/wind|viento/.test(n)) return 'wind';
+    return 'other';
+  }
+  var groups = [];
+  document.querySelectorAll('.gu-peril').forEach(function (p) {
+    var parent = p.parentNode; if (groups.indexOf(parent) < 0) groups.push(parent);
+    var kind = kindOf((p.querySelector('.gu-peril__name') || p).textContent);
+    p.insertAdjacentHTML('afterbegin', '<svg class="gu-wx gu-wx--' + kind + '" viewBox="0 0 48 48" aria-hidden="true">' + ICONS[kind] + '</svg>');
+  });
+  groups.forEach(function (g) {
+    g.classList.add('gu-weather');
+    if (g.querySelector('.gu-status')) {
+      var lg = document.createElement('ul'); lg.className = 'gu-weather__legend'; lg.innerHTML = LEGEND;
+      g.parentNode.insertBefore(lg, g.nextSibling);
+    }
+    whenSeen(g, function () { g.classList.add('is-in'); });
+  });
+
+  /* 3. Growth rings: the three steps light up in order, ending in "covered". */
+  document.querySelectorAll('.gu-rings').forEach(function (rg) {
+    var svg = rg.querySelector('svg'), items = [].slice.call(rg.querySelectorAll('li'));
+    if (!svg || !items.length) return;
+    var track = [].slice.call(svg.querySelectorAll('circle')).filter(function (c) {
+      return !/r-grain|r-core/.test(c.getAttribute('class') || '');
+    }).sort(function (a, b) { return b.r.baseVal.value - a.r.baseVal.value; });
+    var core = svg.querySelector('.r-core');
+    if (core) {
+      var cx = +core.getAttribute('cx'), cy = +core.getAttribute('cy');
+      svg.insertAdjacentHTML('beforeend', '<path class="gu-rings__check" d="M' + (cx - 8) + ' ' + cy + 'l5 5 10-11"/>');
+    }
+    rg.classList.add('gu-rings--live');
+    track.forEach(function (c) {
+      var len = (2 * Math.PI * c.r.baseVal.value).toFixed(1);
+      c.style.strokeDasharray = len; c.style.strokeDashoffset = reduce ? 0 : len; c.setAttribute('data-len', len);
+    });
+    var timer = null;
+    function setStep(k) {
+      track.forEach(function (c, j) {
+        if (j > items.length - 1) return;
+        var len = c.getAttribute('data-len'), was = c.getAttribute('class') || '';
+        if (j > k) { c.setAttribute('class', 'r-next'); c.style.strokeDasharray = '2 6'; c.style.strokeDashoffset = 0; return; }
+        c.setAttribute('class', j < k ? 'r-done' : 'r-now');
+        if (/r-next/.test(was) && !reduce) {
+          c.style.transition = 'none'; c.style.strokeDasharray = len; c.style.strokeDashoffset = len;
+          c.getBoundingClientRect(); c.style.transition = '';
+        } else { c.style.strokeDasharray = len; }
+        c.style.strokeDashoffset = 0;
+      });
+      items.forEach(function (li, j) {
+        var dot = li.querySelector('.k');
+        if (dot) dot.className = 'k' + (j < k ? ' k--done' : j === k ? ' k--now' : '');
+        li.classList.toggle('is-current', j === k); li.classList.toggle('is-later', j > k);
+      });
+      rg.classList.toggle('is-complete', k >= items.length);
+    }
+    items.forEach(function (li, j) { keyActivate(li, function () { if (timer) clearTimeout(timer); setStep(j === items.length - 1 ? items.length : j); }); });
+    if (reduce) { setStep(items.length); return; }
+    setStep(-1);
+    whenSeen(rg, function () {
+      var k = 0;
+      (function next() { setStep(k); k++; if (k <= items.length) timer = setTimeout(next, 1300); })();
+    });
+  });
+
+  /* 4. Big numbers count up once. */
+  document.querySelectorAll('.gu-num, [class*="text-4xl"], [class*="text-5xl"], [class*="text-[4"], [class*="text-[5"]').forEach(function (el) {
+    if (el.children.length) return;
+    var m = el.textContent.trim().match(/^(\d{1,3})$/); if (!m) return;
+    if (parseFloat(getComputedStyle(el).fontSize) < 26) return;
+    var to = +m[1]; if (reduce || to < 2) return;
+    el.textContent = '0';
+    whenSeen(el, function () {
+      var t0 = performance.now();
+      (function tick(t) { var p = Math.min(1, (t - t0) / 1100); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(tick); })(t0);
+    });
+  });
+
+  /* 5. Horizon dividers draw across; section headings rise word by word. */
+  document.querySelectorAll('.gu-horizon-rule').forEach(function (r) { whenSeen(r, function () { r.classList.add('is-in'); }, '0px'); });
+  document.querySelectorAll('body > section h2, main h2').forEach(function (h) {
+    if (reduce || h.closest('.gu-ground')) return;
+    h.classList.remove('gu-settle', 'is-in'); h.classList.add('gu-split');
+    var n = 0;
+    (function walk(node) {
+      [].slice.call(node.childNodes).forEach(function (c) {
+        if (c.nodeType === 3) {
+          var parts = c.textContent.split(/(\s+)/), frag = document.createDocumentFragment();
+          parts.forEach(function (w) {
+            if (!w) return;
+            if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(w)); return; }
+            var s = document.createElement('span'); s.className = 'gu-word'; s.textContent = w;
+            s.style.transitionDelay = (n++ * 55) + 'ms'; frag.appendChild(s);
+          });
+          c.parentNode.replaceChild(frag, c);
+        } else if (c.nodeType === 1 && c.tagName !== 'BR') { walk(c); }
+      });
+    })(h);
+    whenSeen(h, function () { h.classList.add('is-in'); });
+  });
+
+  /* 6. FAQ answers ease open. */
+  document.querySelectorAll('.gu-faq details').forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (!d.open || reduce) return;
+      var a = d.querySelector('.gu-faq__a');
+      if (a && a.animate) a.animate([{ opacity: 0, transform: 'translateY(-6px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'cubic-bezier(0.2,0.7,0.2,1)' });
+    });
+  });
+})();
+
+/* Ground Up kit, part 2: hero entrance, scroll companion, tabs. Runs after gu-kit.js. */
+(function () {
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var header = document.querySelector('header');
+  var h1 = document.querySelector('h1');
+  var hero = h1 && (h1.closest('section') || h1.parentNode);
+  if (hero) hero.classList.add('gu-hero-bg');
+
+  /* 1. Hero headline: words rise out of a mask, then a root line draws under the accent. */
+  var nWords = 0;
+  if (h1 && !reduce) {
+    (function wrap(node) {
+      [].slice.call(node.childNodes).forEach(function (c) {
+        if (c.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function (w) {
+            if (!w) return;
+            if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(' ')); return; }
+            var m = document.createElement('span'); m.className = 'gu-mask';
+            var r = document.createElement('span'); r.className = 'gu-rise'; r.textContent = w;
+            r.style.transitionDelay = (120 + nWords++ * 75) + 'ms'; m.appendChild(r); frag.appendChild(m);
+          });
+          c.parentNode.replaceChild(frag, c);
+        } else if (c.nodeType === 1 && c.tagName !== 'BR') { wrap(c); }
+      });
+    })(h1);
+    var acc = h1.querySelector('em');
+    if (acc) {
+      acc.classList.add('gu-accent-wrap');
+      acc.insertAdjacentHTML('beforeend', '<svg class="gu-root-line" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12 C 30 4, 52 18, 80 10 S 130 4, 158 12 S 186 16, 198 8"/></svg>');
+      var p = acc.querySelector('.gu-root-line path');
+      p.style.setProperty('--l', p.getTotalLength().toFixed(1));
+    }
+    h1.classList.add('gu-hero-anim');
+    var after = [].slice.call(hero.querySelectorAll('p, .gu-btn, .gu-eyebrow, .gu-ground, [class*="grid-cols"] > div'))
+      .filter(function (el) { return !h1.contains(el) && !el.contains(h1) && !el.closest('.gu-ground .gu-ground__caption'); });
+    after = after.filter(function (el) { return !after.some(function (o) { return o !== el && o.contains(el); }); });
+    after.forEach(function (el, i) { el.classList.add('gu-hero-after'); el.style.transitionDelay = (nWords * 75 + 380 + Math.min(i, 8) * 90) + 'ms'; });
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      h1.classList.add('is-go');
+      after.forEach(function (el) { el.classList.add('is-in'); });
+      setTimeout(function () { h1.classList.add('is-drawn'); }, 120 + nWords * 75 + 650);
+      setTimeout(function () { after.forEach(function (el) { el.style.transitionDelay = ''; }); }, 4000);
+    }); });
+  }
+
+  /* 2. Scroll companion: progress line, cascading sections, gentle depth. */
+  var bar = document.createElement('div'); bar.className = 'gu-progress'; bar.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(bar);
+  if (!reduce && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.05 });
+    document.querySelectorAll('body > section, main > section').forEach(function (s) {
+      if (s === hero) return;
+      s.querySelectorAll('[class*="grid-cols"], .gu-lines, ol, ul').forEach(function (g) {
+        if (g.closest('.gu-ground, .gu-rings, .gu-weather, nav, footer, .gu-faq, .gu-cascade')) return;
+        if (g.classList.contains('gu-weather__legend') || g.classList.contains('gu-ground__legend')) return;
+        if (g.children.length < 2) return;
+        g.classList.add('gu-cascade');
+        [].slice.call(g.children).forEach(function (c, i) { c.style.transitionDelay = Math.min(i, 7) * 80 + 'ms'; });
+        io.observe(g);
+      });
+      s.querySelectorAll('.gu-ground, .gu-rings, .gu-faq, blockquote, .gu-weather').forEach(function (b) {
+        if (b.closest('.gu-cascade')) return;
+        b.classList.add('gu-lift'); io.observe(b);
+      });
+    });
+  }
+  var depth = [];
+  if (!reduce && hero) {
+    document.querySelectorAll('[class*="blur-3xl"]').forEach(function (b) { b.classList.add('gu-parallax'); depth.push({ el: b, k: 0.18 }); });
+    // the hero's visual column joins the parallax only after its entrance has played
+    setTimeout(function () {
+      [].slice.call(hero.querySelectorAll('[class*="grid-cols"] > *')).filter(function (c) { return !c.contains(h1) && c.offsetHeight > 200; })
+        .forEach(function (c) { c.classList.add('gu-parallax'); depth.push({ el: c, k: -0.06 }); });
+      frame();
+    }, 2600);
+  }
+
+  /* 3. Tabs: one pill track, a sliding indicator, scroll-spy, compact header. */
+  var nav = header && header.querySelector('nav');
+  var tabs = null, pill = null, links = [], targets = [];
+  if (nav) {
+    var navLinks = [].slice.call(nav.children).filter(function (el) { return el.tagName === 'A'; });
+    var cta = navLinks[navLinks.length - 1];
+    links = navLinks.slice(0, -1);
+    if (links.length) {
+      tabs = document.createElement('div'); tabs.className = 'gu-tabs';
+      pill = document.createElement('span'); pill.className = 'gu-tabs__pill'; pill.setAttribute('aria-hidden', 'true');
+      tabs.appendChild(pill);
+      links.forEach(function (a) { a.className = ''; tabs.appendChild(a); });
+      nav.insertBefore(tabs, cta);
+      targets = links.map(function (a) { var id = (a.getAttribute('href') || '').slice(1); return id ? document.getElementById(id) : null; });
+    }
+  }
+  var active = -1;
+  function movePill(a) {
+    if (!pill) return;
+    if (!a) { tabs.classList.remove('has-pill'); return; }
+    pill.style.width = a.offsetWidth + 'px'; pill.style.transform = 'translateX(' + a.offsetLeft + 'px)';
+    tabs.classList.add('has-pill');
+  }
+  function setActive(i) {
+    if (i === active) return; active = i;
+    links.forEach(function (a, j) { a.classList.toggle('is-active', j === i); if (j === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+    movePill(links[i]);
+    if (links[i] && tabs.scrollWidth > tabs.clientWidth) tabs.scrollTo({ left: links[i].offsetLeft - 24, behavior: reduce ? 'auto' : 'smooth' });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('mouseenter', function () { movePill(a); });
+    a.addEventListener('click', function () { setActive(i); });
+  });
+  if (tabs) tabs.addEventListener('mouseleave', function () { movePill(links[active]); });
+  window.addEventListener('resize', function () { movePill(links[active]); });
+
+  /* photo bands: reveal once, then drift sideways with the scroll (desktop only) */
+  var bands = [].slice.call(document.querySelectorAll('.gu-photoband')).map(function (el) {
+    if ('IntersectionObserver' in window && !reduce) {
+      var bio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { el.classList.add('is-in'); bio.disconnect(); } }); }, { rootMargin: '0px 0px -15% 0px' });
+      bio.observe(el);
+    } else { el.classList.add('is-in'); }
+    return { el: el, track: el.querySelector('.gu-photoband__track') };
+  });
+
+  /* one rAF-throttled scroll loop drives the bar, the hero fade, depth and scroll-spy */
+  var ticking = false;
+  function frame() {
+    ticking = false;
+    var y = window.scrollY, H = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = 'scaleX(' + (H > 0 ? Math.min(1, y / H) : 0) + ')';
+    if (header) header.classList.toggle('is-scrolled', y > 24);
+    if (h1 && !reduce) {
+      var t = Math.min(1, y / (innerHeight * 0.9));
+      h1.style.transform = 'translateY(' + (t * 60).toFixed(1) + 'px)';
+      h1.style.opacity = (1 - t * 0.55).toFixed(3);
+    }
+    depth.forEach(function (d) { d.el.style.transform = 'translate3d(0,' + (y * d.k).toFixed(1) + 'px,0)'; });
+    if (!reduce && innerWidth >= 768) bands.forEach(function (b) {
+      if (!b.track) return;
+      var r = b.el.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+      var p = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height)));
+      var max = Math.max(0, b.track.scrollWidth - b.el.clientWidth);
+      b.track.style.transform = 'translate3d(' + (-p * max).toFixed(1) + 'px,0,0)';
+    });
+    if (targets.length) {
+      var line = innerHeight * 0.35, best = -1;
+      targets.forEach(function (t, i) { if (t && t.getBoundingClientRect().top <= line) best = i; });
+      setActive(best);
+    }
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  frame();
+})();
+
+</script>
+</body>
+</html>
